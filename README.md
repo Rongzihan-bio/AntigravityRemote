@@ -2,7 +2,7 @@
 
 在 iPhone 上查看和操作电脑里的 Antigravity。**非官方 SwiftUI 原生客户端**，通过 Google Remote 后端连接 Windows 上已启用的官方 Remote Control；WebKit 仅用于登录。
 
-当前版本 **0.4.8（14）**，最低支持 **iOS 16.0**。唯一第三方运行依赖为 **SwiftProtobuf 1.41.0**。本项目不隶属于 Google，也不是官方公开 SDK。
+当前版本 **0.4.8（14）**，最低支持 **iOS 16.0**。
 
 **仓库不包含 Google Remote 服务 API key。** 未提供本地配置时仍可编译和运行离线测试，但原生连接会明确提示缺少配置；实际连接需要已配置的本地构建及有效登录会话。
 
@@ -84,7 +84,6 @@ cp Config/Secrets.example.xcconfig Config/Secrets.xcconfig
 
 本项目不提供可用服务密钥，也不保证任意 Google Cloud API key 能访问 Antigravity Remote。配置不替代 Google 登录、账号权限或服务授权。没有配置时构建可以成功，原生请求会在认证和联网前提示「此构建未配置 Remote 服务密钥，请配置本机 Secrets.xcconfig 后重新构建。」，不会使用内置后备密钥。
 
-**不要上传 `Secrets.xcconfig`、真实密钥或包含真实配置的安装包及构建产物。** 构建时注入 App 的值可以从安装包提取；本地忽略文件不等于安装包中的秘密存储。默认 CI 不提供服务密钥，其 Artifact 不能直接用于原生连接。
 
 ## 检查与测试
 
@@ -96,7 +95,6 @@ python3 scripts/audit_protocol.py
 
 模拟器测试默认选择可用的小屏 iPhone，也可用 `SIMULATOR_ID=<UDID> ./scripts/test_native.sh` 指定设备。CI 工作流执行协议检查、测试和无证书构建，并保存 IPA 与日志 Artifact；实际运行结果以仓库 Actions 为准。
 
-测试覆盖协议编解码、分块流、状态合并、认证、写操作保护、缓存、深度链接和界面渲染。**合成样本与模拟器测试不等同于真实后端或 iOS 16 真机验收。** 各项结果见 [0.4.8 验收记录](docs/VALIDATION-0.4.8.md)。
 
 ## 数据与安全边界
 
@@ -108,13 +106,7 @@ python3 scripts/audit_protocol.py
 
 提交 Issue 或诊断材料前，请移除 API key、Cookie、Authorization、账号信息、电脑标识及私人消息；不要提交本地服务配置、含凭据的安装包或抓包。
 
-## 当前限制
 
-- 接入的是官方 Remote 网页使用的内部接口，服务端更新可能导致不兼容；协议字段来源和固定版本见 [Protocol/SOURCES.md](Protocol/SOURCES.md)。
-- Google 可能拒绝嵌入式 WebKit 登录；设置 Safari UA 不保证能通过。当前未接入 `ASWebAuthenticationSession`。
-- 不包含文件编辑、Git 操作、交互终端或 WebRTC。Markdown 不支持 HTML 表格、合并单元格或数学公式。
-- 额度只反映所选电脑返回的数据，不推算 token、费用或跨电脑合计。首页分批展示是本地优化，并非后端摘要分页。
-- 缓存不是离线操作模式。读取缓存后仍需同步才能执行写操作；过期、内存回收或轨迹变化时可能重新加载。阅读位置按消息恢复，不保证长消息内部的精确像素位置。
 
 ## 开发与许可
 
