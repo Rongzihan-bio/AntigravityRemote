@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>WebKit smoke test</title>
+<style>
+  body { margin: 0; padding: 24px; font: 17px -apple-system, sans-serif; }
+  h1 { font-size: 24px; } button, input, a { display: block; font: inherit; margin: 14px 0; padding: 12px; }
+  input { box-sizing: border-box; width: 100%; } small { overflow-wrap: anywhere; }
+</style>
+<h1>WebKit 验证页</h1>
+<p>本地页面 · 不连接 Google</p>
+<label for="draft">未发送的草稿</label><input id="draft" placeholder="普通唤起应保留输入">
+<button onclick="alert('Alert 正常')">Alert</button>
+<button onclick="document.querySelector('#result').textContent = 'Confirm: ' + confirm('继续？')">Confirm</button>
+<button onclick="document.querySelector('#result').textContent = 'Prompt: ' + prompt('请输入', 'initial')">Prompt</button>
+<a href="popup.html" target="_blank" onclick="window.open(this.href, '_blank'); return false">打开共享窗口</a>
+<p id="result" role="status">等待操作</p>
+<small id="ua"></small>
+<script>
+  document.querySelector('#ua').textContent = navigator.userAgent;
+  window.addEventListener('message', event => { if (event.origin === location.origin) document.querySelector('#result').textContent = event.data; });
+</script>
+</html>

@@ -1,0 +1,8167 @@
+{
+  "exa.codeium_common_pb.ImageData": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "base64_data",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "mime_type",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "caption",
+        "number": 3,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "uri",
+        "number": 4,
+        "type": 9,
+        "typeName": ""
+      }
+    ],
+    "name": "ImageData",
+    "nested": []
+  },
+  "exa.codeium_common_pb.Media": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "mime_type",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "description",
+        "number": 4,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "inline_data",
+        "number": 2,
+        "type": 12,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "blobref",
+        "number": 3,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.Blobref"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "encoded_preprocessed_input",
+        "number": 18,
+        "type": 12,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "uri",
+        "number": 5,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "thumbnail",
+        "number": 6,
+        "type": 12,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "duration_seconds",
+        "number": 7,
+        "type": 2,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "media_id",
+        "number": 8,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "display_name",
+        "number": 9,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "ingestion_options",
+        "number": 10,
+        "type": 11,
+        "typeName": ".google.protobuf.Any"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "start_page",
+        "number": 11,
+        "type": 5,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "end_page",
+        "number": 12,
+        "type": 5,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "start_time_ms",
+        "number": 13,
+        "type": 3,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "end_time_ms",
+        "number": 14,
+        "type": 3,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "fps",
+        "number": 15,
+        "type": 1,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "media_resolution",
+        "number": 16,
+        "type": 14,
+        "typeName": ".exa.codeium_common_pb.MediaResolution"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "content_layers",
+        "number": 17,
+        "type": 14,
+        "typeName": ".exa.codeium_common_pb.VideoContentLayer"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "document_content_layers",
+        "number": 19,
+        "type": 14,
+        "typeName": ".exa.codeium_common_pb.DocumentContentLayer"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "sheet_index",
+        "number": 20,
+        "type": 5,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "visible_cells",
+        "number": 21,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "spreadsheet_content_layers",
+        "number": 22,
+        "type": 14,
+        "typeName": ".exa.codeium_common_pb.SpreadsheetContentLayer"
+      }
+    ],
+    "name": "Media",
+    "nested": []
+  },
+  "exa.codeium_common_pb.ModelOrAlias": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "model",
+        "number": 1,
+        "type": 14,
+        "typeName": ".exa.codeium_common_pb.Model"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "alias",
+        "number": 2,
+        "type": 14,
+        "typeName": ".exa.codeium_common_pb.ModelAlias"
+      }
+    ],
+    "name": "ModelOrAlias",
+    "nested": []
+  },
+  "exa.codeium_common_pb.RemoteControlDetails": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "user_agent",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "transport",
+        "number": 2,
+        "type": 14,
+        "typeName": ".exa.codeium_common_pb.RemoteControlDetails.Transport"
+      }
+    ],
+    "name": "RemoteControlDetails",
+    "nested": []
+  },
+  "exa.codeium_common_pb.TextOrScopeItem": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "text",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "item",
+        "number": 2,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.ContextScopeItem"
+      }
+    ],
+    "name": "TextOrScopeItem",
+    "nested": []
+  },
+  "exa.cortex_pb.ApprovalInteraction": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "confirm",
+        "number": 1,
+        "type": 8,
+        "typeName": ""
+      }
+    ],
+    "name": "ApprovalInteraction",
+    "nested": []
+  },
+  "exa.cortex_pb.ArtifactSnapshot": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "artifact_name",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "artifact_absolute_uri",
+        "number": 3,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "last_edited",
+        "number": 4,
+        "type": 11,
+        "typeName": ".google.protobuf.Timestamp"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "review_state",
+        "number": 5,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.ArtifactReviewState"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "artifact_metadata",
+        "number": 6,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.ArtifactMetadata"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "content",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "url_artifact_payload",
+        "number": 7,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.UrlArtifactPayload"
+      }
+    ],
+    "name": "ArtifactSnapshot",
+    "nested": []
+  },
+  "exa.cortex_pb.AskQuestionEntry": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "question",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "options",
+        "number": 2,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.AskQuestionOption"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "is_multi_select",
+        "number": 3,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "selected_option_ids",
+        "number": 4,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "write_in_response",
+        "number": 5,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "skipped",
+        "number": 6,
+        "type": 8,
+        "typeName": ""
+      }
+    ],
+    "name": "AskQuestionEntry",
+    "nested": []
+  },
+  "exa.cortex_pb.AskQuestionInteraction": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "responses",
+        "number": 1,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.AskQuestionEntry"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "cancelled",
+        "number": 2,
+        "type": 8,
+        "typeName": ""
+      }
+    ],
+    "name": "AskQuestionInteraction",
+    "nested": []
+  },
+  "exa.cortex_pb.AskQuestionInteractionSpec": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "questions",
+        "number": 1,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.AskQuestionEntry"
+      }
+    ],
+    "name": "AskQuestionInteractionSpec",
+    "nested": []
+  },
+  "exa.cortex_pb.AskQuestionOption": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "id",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "text",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      }
+    ],
+    "name": "AskQuestionOption",
+    "nested": []
+  },
+  "exa.cortex_pb.CascadeConfig": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "planner_config",
+        "number": 1,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadePlannerConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "checkpoint_config",
+        "number": 2,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CheckpointConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "executor_config",
+        "number": 3,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeExecutorConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "trajectory_conversion_config",
+        "number": 4,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.TrajectoryConversionConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "apply_model_default_override",
+        "number": 6,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "conversation_history_config",
+        "number": 7,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.ConversationHistoryConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "split_dynamic_prompt_sections",
+        "number": 8,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "message_config",
+        "number": 9,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.MessageConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "use_db_trajectory",
+        "number": 10,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "agent_api_config",
+        "number": 11,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.AgentApiConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "dynamic_workspace_uris",
+        "number": 12,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "battle_mode_config",
+        "number": 13,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.BattleModeConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "media_compression_config",
+        "number": 14,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.MediaCompressionConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "model_tiers",
+        "number": 15,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.ModelTierConfig"
+      }
+    ],
+    "name": "CascadeConfig",
+    "nested": []
+  },
+  "exa.cortex_pb.CascadePlannerConfig": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "conversational",
+        "number": 2,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeConversationalPlannerConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "google",
+        "number": 26,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeConversationalPlannerConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "cider",
+        "number": 36,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeConversationalPlannerConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "custom_agent",
+        "number": 39,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CustomAgentConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "custom_agent_config_absolute_uri",
+        "number": 40,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "google_minimal",
+        "number": 44,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeConversationalPlannerConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "declarative_mixin_config",
+        "number": 46,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.DeclarativeComponentConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "customization_config",
+        "number": 42,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CustomizationConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "customization_discovery_config",
+        "number": 57,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CustomizationDiscoveryConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "prompt_section_customization_config",
+        "number": 41,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.PromptSectionCustomizationConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "tool_config",
+        "number": 13,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeToolConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "step_string_converter_config",
+        "number": 31,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.StepStringConverterConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "plan_model",
+        "number": 1,
+        "type": 14,
+        "typeName": ".exa.codeium_common_pb.Model"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "requested_model",
+        "number": 15,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.ModelOrAlias"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "model_name",
+        "number": 28,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "custom_model_info_override",
+        "number": 27,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.ModelInfo"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "max_output_tokens",
+        "number": 6,
+        "type": 13,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "no_tool_explanation",
+        "number": 7,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "no_tool_summary",
+        "number": 33,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "truncation_threshold_tokens",
+        "number": 14,
+        "type": 5,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "ephemeral_messages_config",
+        "number": 21,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.EphemeralMessagesConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "show_all_errors",
+        "number": 25,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "retry_config",
+        "number": 30,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.PlannerRetryConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "knowledge_config",
+        "number": 32,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.KnowledgeConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "agentic_mode_config",
+        "number": 35,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.AgenticModeConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "no_wait_for_previous_tools",
+        "number": 37,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "experiments",
+        "number": 43,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.Experiments"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "disable_loop_detection",
+        "number": 47,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "loop_error_model_message",
+        "number": 54,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "disable_subagent_config_adjustment",
+        "number": 48,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "use_ai_credits",
+        "number": 51,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "supports_latex_rendering",
+        "number": 53,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "autonomous",
+        "number": 55,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "completion_config_override",
+        "number": 56,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.CompletionConfiguration"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "customization_token_budget",
+        "number": 58,
+        "type": 5,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "rules_token_budget",
+        "number": 59,
+        "type": 5,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "plan_execute_config",
+        "number": 60,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.PlanExecuteConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "response_language",
+        "number": 61,
+        "type": 9,
+        "typeName": ""
+      }
+    ],
+    "name": "CascadePlannerConfig",
+    "nested": []
+  },
+  "exa.cortex_pb.CascadeRunCommandInteraction": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "confirm",
+        "number": 1,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "proposed_command_line",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "submitted_command_line",
+        "number": 3,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "sandbox_override",
+        "number": 4,
+        "type": 8,
+        "typeName": ""
+      }
+    ],
+    "name": "CascadeRunCommandInteraction",
+    "nested": []
+  },
+  "exa.cortex_pb.CascadeUserInteraction": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "trajectory_id",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "step_index",
+        "number": 2,
+        "type": 13,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "timed_out",
+        "number": 24,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "remote_control_details",
+        "number": 25,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.RemoteControlDetails"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "elicitation",
+        "number": 20,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.ElicitationInteraction"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "permission",
+        "number": 21,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.PermissionInteraction"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "ask_question",
+        "number": 22,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.AskQuestionInteraction"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "deploy",
+        "number": 4,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeDeployInteraction"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "run_command",
+        "number": 5,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeRunCommandInteraction"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "open_browser_url",
+        "number": 6,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeOpenBrowserUrlInteraction"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "run_extension_code",
+        "number": 7,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeRunExtensionCodeInteraction"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "execute_browser_javascript",
+        "number": 8,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeExecuteBrowserJavaScriptInteraction"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "capture_browser_screenshot",
+        "number": 9,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeCaptureBrowserScreenshotInteraction"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "click_browser_pixel",
+        "number": 10,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeClickBrowserPixelInteraction"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "browser_action",
+        "number": 13,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeBrowserActionInteraction"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "open_browser_setup",
+        "number": 14,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeOpenBrowserSetupInteraction"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "confirm_browser_setup",
+        "number": 15,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeConfirmBrowserSetupInteraction"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "send_command_input",
+        "number": 16,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeSendCommandInputInteraction"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "read_url_content",
+        "number": 17,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeReadUrlContentInteraction"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "mcp",
+        "number": 18,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeMcpInteraction"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "file_permission",
+        "number": 19,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.FilePermissionInteraction"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "approval_interaction",
+        "number": 23,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.ApprovalInteraction"
+      }
+    ],
+    "name": "CascadeUserInteraction",
+    "nested": []
+  },
+  "exa.cortex_pb.CortexErrorDetails": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "user_error_message",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "model_error_message",
+        "number": 9,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "structured_error_parts",
+        "number": 8,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.StructuredErrorPart"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "short_error",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "full_error",
+        "number": 3,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "is_benign",
+        "number": 4,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "error_code",
+        "number": 7,
+        "type": 13,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "details",
+        "number": 5,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "error_id",
+        "number": 6,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "rpc_error_details",
+        "number": 10,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "sherlog_link",
+        "number": 11,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "user_error_number",
+        "number": 12,
+        "type": 9,
+        "typeName": ""
+      }
+    ],
+    "name": "CortexErrorDetails",
+    "nested": []
+  },
+  "exa.cortex_pb.CortexStepAskQuestion": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "questions",
+        "number": 1,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.AskQuestionEntry"
+      }
+    ],
+    "name": "CortexStepAskQuestion",
+    "nested": []
+  },
+  "exa.cortex_pb.CortexStepGeneric": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "args",
+        "number": 1,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepGeneric.ArgsEntry"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "result",
+        "number": 2,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.GenericStepResult"
+      }
+    ],
+    "name": "CortexStepGeneric",
+    "nested": [
+      {
+        "fields": [
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "key",
+            "number": 1,
+            "type": 9,
+            "typeName": ""
+          },
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "value",
+            "number": 2,
+            "type": 9,
+            "typeName": ""
+          }
+        ],
+        "name": "ArgsEntry",
+        "nested": []
+      }
+    ]
+  },
+  "exa.cortex_pb.CortexStepGeneric.ArgsEntry": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "key",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "value",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      }
+    ],
+    "name": "ArgsEntry",
+    "nested": []
+  },
+  "exa.cortex_pb.CortexStepMetadata": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "sensitivity_level",
+        "number": 39,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.SensitivityLevel"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "step_generation_version",
+        "number": 21,
+        "type": 13,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "created_at",
+        "number": 1,
+        "type": 11,
+        "typeName": ".google.protobuf.Timestamp"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "viewable_at",
+        "number": 6,
+        "type": 11,
+        "typeName": ".google.protobuf.Timestamp"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "finished_generating_at",
+        "number": 7,
+        "type": 11,
+        "typeName": ".google.protobuf.Timestamp"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "last_completed_chunk_at",
+        "number": 22,
+        "type": 11,
+        "typeName": ".google.protobuf.Timestamp"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "started_at",
+        "number": 32,
+        "type": 11,
+        "typeName": ".google.protobuf.Timestamp"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "completed_at",
+        "number": 8,
+        "type": 11,
+        "typeName": ".google.protobuf.Timestamp"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "source",
+        "number": 3,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.CortexStepSource"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "tool_call",
+        "number": 4,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.ChatToolCall"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "modified_tool_call",
+        "number": 29,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.ChatToolCall"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "arguments_order",
+        "number": 5,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "model_usage",
+        "number": 9,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.ModelUsageStats"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "retry_infos",
+        "number": 28,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.RetryInfo"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "model_cost",
+        "number": 10,
+        "type": 2,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "generator_model",
+        "number": 11,
+        "type": 14,
+        "typeName": ".exa.codeium_common_pb.Model"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "requested_model",
+        "number": 13,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.ModelOrAlias"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "model_info",
+        "number": 24,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.ModelInfo"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "execution_id",
+        "number": 12,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "flow_credits_used",
+        "number": 14,
+        "type": 5,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "prompt_credits_used",
+        "number": 15,
+        "type": 5,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "non_standard_credit_reasons",
+        "number": 18,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.CortexStepCreditReason"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "tool_call_choices",
+        "number": 16,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.ChatToolCall"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "tool_call_choice_reason",
+        "number": 17,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "cortex_request_source",
+        "number": 19,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.CortexRequestSource"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "tool_call_output_tokens",
+        "number": 23,
+        "type": 5,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "source_trajectory_step_info",
+        "number": 20,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.SourceTrajectoryStepInfo"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "snapshot_metadata",
+        "number": 25,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.SnapshotMetadata"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "internal_metadata",
+        "number": 26,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepInternalMetadata"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "wait_for_previous_tools",
+        "number": 27,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "tool_summary",
+        "number": 30,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "tool_action",
+        "number": 31,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "is_interrupting_step",
+        "number": 33,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "pre_tool_hook_results",
+        "number": 34,
+        "type": 11,
+        "typeName": ".exa.hooks_pb.PreToolHookResult"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "model_api_content_id",
+        "number": 35,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "data_access",
+        "number": 36,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.DataAccessMetadata"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "remote_control_details",
+        "number": 37,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.RemoteControlDetails"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "tool_source",
+        "number": 38,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.CortexComponentSource"
+      }
+    ],
+    "name": "CortexStepMetadata",
+    "nested": []
+  },
+  "exa.cortex_pb.CortexStepNotifyUser": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "review_absolute_uris",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "notification_content",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "is_blocking",
+        "number": 3,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "confidence_score",
+        "number": 4,
+        "type": 2,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "confidence_justification",
+        "number": 5,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "should_auto_proceed",
+        "number": 8,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "diffs_uri",
+        "number": 6,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "ask_for_user_feedback",
+        "number": 7,
+        "type": 8,
+        "typeName": ""
+      }
+    ],
+    "name": "CortexStepNotifyUser",
+    "nested": []
+  },
+  "exa.cortex_pb.CortexStepPlannerResponse": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "response",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "modified_response",
+        "number": 8,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "thinking",
+        "number": 3,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "raw_thinking",
+        "number": 16,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "signature",
+        "number": 4,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "thinking_signature",
+        "number": 14,
+        "type": 12,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "thinking_redacted",
+        "number": 5,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "message_id",
+        "number": 6,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "provider_assigned_message_id",
+        "number": 15,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "tool_calls",
+        "number": 7,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.ChatToolCall"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "knowledge_base_items",
+        "number": 2,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.KnowledgeBaseItemWithMetadata"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "thinking_duration",
+        "number": 11,
+        "type": 11,
+        "typeName": ".google.protobuf.Duration"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "stop_reason",
+        "number": 12,
+        "type": 14,
+        "typeName": ".exa.codeium_common_pb.StopReason"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "recitation_metadata",
+        "number": 13,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.RecitationMetadata"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "grounding_metadata",
+        "number": 19,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.GroundingMetadata"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "side_channels",
+        "number": 17,
+        "type": 11,
+        "typeName": ".google.protobuf.Any"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "passback_context",
+        "number": 18,
+        "type": 11,
+        "typeName": ".google.protobuf.Any"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "media",
+        "number": 20,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.Media"
+      }
+    ],
+    "name": "CortexStepPlannerResponse",
+    "nested": []
+  },
+  "exa.cortex_pb.CortexStepRunCommand": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "command_line",
+        "number": 23,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "proposed_command_line",
+        "number": 25,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "cwd",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "wait_ms_before_async",
+        "number": 12,
+        "type": 4,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "should_auto_run",
+        "number": 15,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "requested_terminal_id",
+        "number": 17,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "sandbox_override",
+        "number": 27,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "run_persistent",
+        "number": 28,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "notification_timeout_seconds",
+        "number": 30,
+        "type": 4,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "is_daemon",
+        "number": 32,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "environment_id",
+        "number": 38,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "blocking",
+        "number": 11,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "command_id",
+        "number": 13,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "exit_code",
+        "number": 6,
+        "type": 5,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "user_rejected",
+        "number": 14,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "auto_run_decision",
+        "number": 16,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.AutoRunDecision"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "terminal_id",
+        "number": 18,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "combined_output",
+        "number": 21,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.RunCommandOutput"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "combined_output_snapshot",
+        "number": 26,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.RunCommandOutput"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "used_ide_terminal",
+        "number": 22,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "raw_debug_output",
+        "number": 24,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "sandbox_errors",
+        "number": 29,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "shell_name",
+        "number": 31,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "is_trusted_cli",
+        "number": 33,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "ran_in_sandbox",
+        "number": 34,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "sandbox_bypass_disabled",
+        "number": 35,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "sandboxed_trusted_cli",
+        "number": 36,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "timed_out",
+        "number": 37,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "command",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "args",
+        "number": 3,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "stdout",
+        "number": 4,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "stderr",
+        "number": 5,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "stdout_buffer",
+        "number": 7,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "stderr_buffer",
+        "number": 8,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "stdout_lines_above",
+        "number": 9,
+        "type": 13,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "stderr_lines_above",
+        "number": 10,
+        "type": 13,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "stdout_output",
+        "number": 19,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.RunCommandOutput"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "stderr_output",
+        "number": 20,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.RunCommandOutput"
+      }
+    ],
+    "name": "CortexStepRunCommand",
+    "nested": []
+  },
+  "exa.cortex_pb.CortexStepUserInput": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "items",
+        "number": 3,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.TextOrScopeItem"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "user_response",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "active_user_state",
+        "number": 4,
+        "type": 11,
+        "typeName": ".exa.context_module_pb.ContextModuleResult"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "artifact_comments",
+        "number": 7,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.ArtifactComment"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "file_diff_comments",
+        "number": 10,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.FileDiffComment"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "file_comments",
+        "number": 11,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.FileComment"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "client_type",
+        "number": 8,
+        "type": 14,
+        "typeName": ".exa.chat_client_server_pb.ChatClientRequestStreamClientType"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "user_config",
+        "number": 12,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "last_user_config",
+        "number": 13,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "side_channels",
+        "number": 15,
+        "type": 11,
+        "typeName": ".google.protobuf.Any"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "tags",
+        "number": 16,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "user_identity",
+        "number": 17,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.UserIdentity"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "user_agent_spec",
+        "number": 18,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CustomAgentSpec"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "media",
+        "number": 9,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.Media"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "client_message_id",
+        "number": 19,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "is_queued_message",
+        "number": 6,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "query",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "images",
+        "number": 5,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.ImageData"
+      }
+    ],
+    "name": "CortexStepUserInput",
+    "nested": []
+  },
+  "exa.cortex_pb.CortexTrajectoryMetadata": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "workspaces",
+        "number": 1,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexWorkspaceMetadata"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "created_at",
+        "number": 2,
+        "type": 11,
+        "typeName": ".google.protobuf.Timestamp"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "initialization_state_id",
+        "number": 3,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "parent_conversation_id",
+        "number": 5,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "root_conversation_id",
+        "number": 6,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "workspace_uris",
+        "number": 7,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "subagent_spec",
+        "number": 8,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.SubagentSpec"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "static_config",
+        "number": 10,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CustomAgentSpec"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "executable_spec",
+        "number": 11,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.ExecutableScriptSpec"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "source_metadata",
+        "number": 12,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.SourceMetadata"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "mendel_experiment_ids",
+        "number": 15,
+        "type": 5,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "agent_script",
+        "number": 4,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.AgentScriptItem"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "is_battle_mode_fork",
+        "number": 16,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "project_id",
+        "number": 18,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "environment_id",
+        "number": 19,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "nesting_depth",
+        "number": 17,
+        "type": 5,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "tags",
+        "number": 20,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "replacements",
+        "number": 21,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.StringReplacement"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "battle_mode_metadata",
+        "number": 22,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.BattleModeMetadata"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "remote_control_details",
+        "number": 23,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.RemoteControlDetails"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "sensitivity_level",
+        "number": 24,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.SensitivityLevel"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "interaction_mode",
+        "number": 25,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.InteractionMode"
+      }
+    ],
+    "name": "CortexTrajectoryMetadata",
+    "nested": []
+  },
+  "exa.cortex_pb.CortexWorkspaceMetadata": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "workspace_folder_absolute_uri",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "git_root_absolute_uri",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "repository",
+        "number": 3,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.Repository"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "branch_name",
+        "number": 4,
+        "type": 9,
+        "typeName": ""
+      }
+    ],
+    "name": "CortexWorkspaceMetadata",
+    "nested": []
+  },
+  "exa.cortex_pb.FilePermissionInteraction": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "allow",
+        "number": 1,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "scope",
+        "number": 2,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.PermissionScope"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "absolute_path_uri",
+        "number": 3,
+        "type": 9,
+        "typeName": ""
+      }
+    ],
+    "name": "FilePermissionInteraction",
+    "nested": []
+  },
+  "exa.cortex_pb.FilePermissionInteractionSpec": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "absolute_path_uri",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "is_directory",
+        "number": 2,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "block_reason",
+        "number": 3,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.FilePermissionInteractionSpec.BlockReason"
+      }
+    ],
+    "name": "FilePermissionInteractionSpec",
+    "nested": []
+  },
+  "exa.cortex_pb.GenericStepResult": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "result",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "result_struct",
+        "number": 10,
+        "type": 11,
+        "typeName": ".google.protobuf.Struct"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "result_value",
+        "number": 11,
+        "type": 11,
+        "typeName": ".genai.Value"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "media",
+        "number": 4,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.Media"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "full_output_uri",
+        "number": 7,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "payload",
+        "number": 6,
+        "type": 11,
+        "typeName": ".google.protobuf.Any"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "step_render_info",
+        "number": 3,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.StepRenderInfo"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "tool_call_step",
+        "number": 8,
+        "type": 11,
+        "typeName": ".genai.ToolCallStep"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "tool_result_step",
+        "number": 9,
+        "type": 11,
+        "typeName": ".genai.ToolResultStep"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "metadata",
+        "number": 2,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.GenericStepResult.MetadataEntry"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "data",
+        "number": 5,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.GenericStepResult.DataEntry"
+      }
+    ],
+    "name": "GenericStepResult",
+    "nested": [
+      {
+        "fields": [
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "key",
+            "number": 1,
+            "type": 9,
+            "typeName": ""
+          },
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "value",
+            "number": 2,
+            "type": 9,
+            "typeName": ""
+          }
+        ],
+        "name": "MetadataEntry",
+        "nested": []
+      },
+      {
+        "fields": [
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "key",
+            "number": 1,
+            "type": 9,
+            "typeName": ""
+          },
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "value",
+            "number": 2,
+            "type": 11,
+            "typeName": ".google.protobuf.Any"
+          }
+        ],
+        "name": "DataEntry",
+        "nested": []
+      }
+    ]
+  },
+  "exa.cortex_pb.GenericStepResult.DataEntry": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "key",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "value",
+        "number": 2,
+        "type": 11,
+        "typeName": ".google.protobuf.Any"
+      }
+    ],
+    "name": "DataEntry",
+    "nested": []
+  },
+  "exa.cortex_pb.GenericStepResult.MetadataEntry": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "key",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "value",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      }
+    ],
+    "name": "MetadataEntry",
+    "nested": []
+  },
+  "exa.cortex_pb.PermissionInteraction": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "allow",
+        "number": 1,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "scope",
+        "number": 2,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.PermissionScope"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "edited_target",
+        "number": 6,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "persist_grants",
+        "number": 4,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.PermissionGrantsConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "user_deny_instruction",
+        "number": 5,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "sandbox_override",
+        "number": 3,
+        "type": 8,
+        "typeName": ""
+      }
+    ],
+    "name": "PermissionInteraction",
+    "nested": []
+  },
+  "exa.cortex_pb.PermissionInteractionSpec": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "resource",
+        "number": 1,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.PermissionResource"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "persist_suggestion_type",
+        "number": 3,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.PermissionInteractionSpec.PersistSuggestionType"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "suggested_persist_pattern",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "reason",
+        "number": 4,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "action_description",
+        "number": 5,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "trigger_source",
+        "number": 6,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.PermissionInteractionSpec.TriggerSource"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "shell_name",
+        "number": 7,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "approval_scope_filter",
+        "number": 8,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.PermissionScope"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "persist_matches_conversation",
+        "number": 9,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "once_covers_task",
+        "number": 10,
+        "type": 8,
+        "typeName": ""
+      }
+    ],
+    "name": "PermissionInteractionSpec",
+    "nested": [
+      {
+        "fields": [
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "type",
+            "number": 1,
+            "type": 14,
+            "typeName": ".exa.cortex_pb.PermissionInteractionSpec.TriggerSource.Type"
+          },
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "detail",
+            "number": 2,
+            "type": 9,
+            "typeName": ""
+          }
+        ],
+        "name": "TriggerSource",
+        "nested": []
+      }
+    ]
+  },
+  "exa.cortex_pb.PermissionInteractionSpec.TriggerSource": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "type",
+        "number": 1,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.PermissionInteractionSpec.TriggerSource.Type"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "detail",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      }
+    ],
+    "name": "TriggerSource",
+    "nested": []
+  },
+  "exa.cortex_pb.PermissionResource": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "action",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "target",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      }
+    ],
+    "name": "PermissionResource",
+    "nested": []
+  },
+  "exa.cortex_pb.RequestedInteraction": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "elicitation",
+        "number": 20,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.ElicitationInteractionSpec"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "permission",
+        "number": 21,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.PermissionInteractionSpec"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "ask_question",
+        "number": 22,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.AskQuestionInteractionSpec"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "deploy",
+        "number": 2,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeDeployInteractionSpec"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "run_command",
+        "number": 3,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeRunCommandInteractionSpec"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "open_browser_url",
+        "number": 4,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeOpenBrowserUrlInteractionSpec"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "run_extension_code",
+        "number": 5,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeRunExtensionCodeInteractionSpec"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "execute_browser_javascript",
+        "number": 7,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeExecuteBrowserJavaScriptInteractionSpec"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "capture_browser_screenshot",
+        "number": 8,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeCaptureBrowserScreenshotInteractionSpec"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "click_browser_pixel",
+        "number": 9,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeClickBrowserPixelInteractionSpec"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "browser_action",
+        "number": 13,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeBrowserActionInteraction"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "open_browser_setup",
+        "number": 14,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeOpenBrowserSetupInteraction"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "confirm_browser_setup",
+        "number": 15,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeConfirmBrowserSetupInteraction"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "send_command_input",
+        "number": 16,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeSendCommandInputInteractionSpec"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "read_url_content",
+        "number": 17,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeReadUrlContentInteractionSpec"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "mcp",
+        "number": 18,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeMcpInteractionSpec"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "file_permission",
+        "number": 19,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.FilePermissionInteractionSpec"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "approval_interaction",
+        "number": 23,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.ApprovalInteractionSpec"
+      }
+    ],
+    "name": "RequestedInteraction",
+    "nested": []
+  },
+  "exa.cortex_pb.RunCommandOutput": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "full",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "truncated",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "num_lines_above",
+        "number": 3,
+        "type": 13,
+        "typeName": ""
+      }
+    ],
+    "name": "RunCommandOutput",
+    "nested": []
+  },
+  "exa.cortex_pb.SourceMetadata": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "tool",
+        "number": 1,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.ToolSourceMetadata"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "sidecar",
+        "number": 2,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.SidecarCommandSource"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "hide_from_conversation_list",
+        "number": 3,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "conversation_id",
+        "number": 4,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "step_index",
+        "number": 5,
+        "type": 5,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "root_conversation_id",
+        "number": 6,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "content_kind",
+        "number": 9,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.SourceMetadata.ContentKind"
+      }
+    ],
+    "name": "SourceMetadata",
+    "nested": []
+  },
+  "exa.cortex_pb.SourceTrajectoryStepInfo": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "trajectory_id",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "step_index",
+        "number": 2,
+        "type": 13,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "metadata_index",
+        "number": 3,
+        "type": 13,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "cascade_id",
+        "number": 4,
+        "type": 9,
+        "typeName": ""
+      }
+    ],
+    "name": "SourceTrajectoryStepInfo",
+    "nested": []
+  },
+  "exa.cortex_pb.TrajectoryFileDiff": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "uri",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "original_content",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "modified_content",
+        "number": 3,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "is_artifact_file",
+        "number": 4,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "is_knowledge_file",
+        "number": 5,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "last_modified_at",
+        "number": 6,
+        "type": 11,
+        "typeName": ".google.protobuf.Timestamp"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "has_model_edited",
+        "number": 7,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "first_touched_step_index",
+        "number": 8,
+        "type": 13,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "last_touched_step_index",
+        "number": 9,
+        "type": 13,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "is_noop",
+        "number": 10,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "original_content_hash",
+        "number": 11,
+        "type": 12,
+        "typeName": ""
+      }
+    ],
+    "name": "TrajectoryFileDiff",
+    "nested": []
+  },
+  "exa.jetski_cortex_pb.AgentStateUpdate": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "conversation_id",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "trajectory_id",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "status",
+        "number": 3,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.CascadeRunStatus"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "executable_status",
+        "number": 4,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.CascadeRunStatus"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "executor_loop_status",
+        "number": 5,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.CascadeRunStatus"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "executor_metadata",
+        "number": 6,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.ExecutorMetadata"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "main_trajectory_update",
+        "number": 7,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.TrajectoryUpdate"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "subtrajectory_updates",
+        "number": 8,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.AgentStateUpdate.SubtrajectoryUpdatesEntry"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "artifact_snapshots_update",
+        "number": 10,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.ArtifactSnapshotsUpdate"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "trajectory_file_diffs_update",
+        "number": 11,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.TrajectoryFileDiffsUpdate"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "background_tasks_update",
+        "number": 17,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.BackgroundTasksUpdate"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "credit_usage_summary",
+        "number": 15,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.CreditUsageSummary"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "cost_summary",
+        "number": 16,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.ConversationCostSummary"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "fully_idle",
+        "number": 18,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "compaction_info",
+        "number": 19,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.CompactionInfo"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "pending_agent_messages_update",
+        "number": 20,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.PendingAgentMessagesUpdate"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "bookmarks",
+        "number": 21,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "accumulated_sections_update",
+        "number": 22,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.AccumulatedSectionsUpdate"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "active_hook",
+        "number": 23,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.HookStatus"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "step_hooks",
+        "number": 24,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.AgentStateUpdate.StepHooksEntry"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "execution_status",
+        "number": 25,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.ExecutionStatus"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "open_elsewhere",
+        "number": 26,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "turns_update",
+        "number": 27,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.TurnsUpdate"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "context_window_usage",
+        "number": 28,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.ContextWindowUsage"
+      }
+    ],
+    "name": "AgentStateUpdate",
+    "nested": [
+      {
+        "fields": [
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "key",
+            "number": 1,
+            "type": 9,
+            "typeName": ""
+          },
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "value",
+            "number": 2,
+            "type": 11,
+            "typeName": ".exa.jetski_cortex_pb.TrajectoryUpdate"
+          }
+        ],
+        "name": "SubtrajectoryUpdatesEntry",
+        "nested": []
+      },
+      {
+        "fields": [
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "key",
+            "number": 1,
+            "type": 5,
+            "typeName": ""
+          },
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "value",
+            "number": 2,
+            "type": 11,
+            "typeName": ".exa.jetski_cortex_pb.HookStatus"
+          }
+        ],
+        "name": "StepHooksEntry",
+        "nested": []
+      }
+    ]
+  },
+  "exa.jetski_cortex_pb.AgentStateUpdate.StepHooksEntry": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "key",
+        "number": 1,
+        "type": 5,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "value",
+        "number": 2,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.HookStatus"
+      }
+    ],
+    "name": "StepHooksEntry",
+    "nested": []
+  },
+  "exa.jetski_cortex_pb.AgentStateUpdate.SubtrajectoryUpdatesEntry": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "key",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "value",
+        "number": 2,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.TrajectoryUpdate"
+      }
+    ],
+    "name": "SubtrajectoryUpdatesEntry",
+    "nested": []
+  },
+  "exa.jetski_cortex_pb.ArtifactSnapshotsUpdate": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "indices",
+        "number": 1,
+        "type": 13,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "artifact_snapshots",
+        "number": 2,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.ArtifactSnapshot"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "total_length",
+        "number": 3,
+        "type": 13,
+        "typeName": ""
+      }
+    ],
+    "name": "ArtifactSnapshotsUpdate",
+    "nested": []
+  },
+  "exa.jetski_cortex_pb.CascadeTrajectorySummary": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "summary",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "step_count",
+        "number": 2,
+        "type": 13,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "last_modified_time",
+        "number": 3,
+        "type": 11,
+        "typeName": ".google.protobuf.Timestamp"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "trajectory_id",
+        "number": 4,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "status",
+        "number": 5,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.CascadeRunStatus"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "created_time",
+        "number": 7,
+        "type": 11,
+        "typeName": ".google.protobuf.Timestamp"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "waiting_steps",
+        "number": 8,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.CortexTrajectoryStepWithIndex"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "workspaces",
+        "number": 9,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexWorkspaceMetadata"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "last_user_input_time",
+        "number": 10,
+        "type": 11,
+        "typeName": ".google.protobuf.Timestamp"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "last_user_input_step_index",
+        "number": 16,
+        "type": 13,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "latest_notify_user_step",
+        "number": 12,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.CortexTrajectoryStepWithIndex"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "latest_task_boundary_step",
+        "number": 14,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.CortexTrajectoryStepWithIndex"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "annotations",
+        "number": 15,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.ConversationAnnotations"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "trajectory_metadata",
+        "number": 17,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexTrajectoryMetadata"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "has_active_children",
+        "number": 18,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "battle_mode_info",
+        "number": 19,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.BattleModeInfo"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "source",
+        "number": 20,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.CortexTrajectorySource"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "not_fully_idle",
+        "number": 21,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "trajectory_type",
+        "number": 22,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.CortexTrajectoryType"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "killed",
+        "number": 23,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "fork_parent_conversation_id",
+        "number": 24,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "interrupted",
+        "number": 25,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "has_activity",
+        "number": 26,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "cloud",
+        "number": 27,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "latest_executor_termination_reason",
+        "number": 28,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.ExecutorTerminationReason"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "background_task_count",
+        "number": 29,
+        "type": 13,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "has_running_subagents",
+        "number": 30,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "code_review_ids",
+        "number": 31,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "open_card_count",
+        "number": 32,
+        "type": 13,
+        "typeName": ""
+      }
+    ],
+    "name": "CascadeTrajectorySummary",
+    "nested": []
+  },
+  "exa.jetski_cortex_pb.ConversationAnnotations": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "title",
+        "number": 1,
+        "oneofIndex": 0,
+        "proto3Optional": true,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "tags",
+        "number": 3,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "archived",
+        "number": 4,
+        "oneofIndex": 1,
+        "proto3Optional": true,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "archival_status_timestamp",
+        "number": 5,
+        "type": 11,
+        "typeName": ".google.protobuf.Timestamp"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "starred",
+        "number": 6,
+        "oneofIndex": 2,
+        "proto3Optional": true,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "last_user_view_time",
+        "number": 7,
+        "type": 11,
+        "typeName": ".google.protobuf.Timestamp"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "marked_as_unread",
+        "number": 8,
+        "oneofIndex": 3,
+        "proto3Optional": true,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "group_id",
+        "number": 9,
+        "oneofIndex": 4,
+        "proto3Optional": true,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "group_index",
+        "number": 10,
+        "oneofIndex": 5,
+        "proto3Optional": true,
+        "type": 5,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "group_description",
+        "number": 11,
+        "oneofIndex": 6,
+        "proto3Optional": true,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "pinned",
+        "number": 12,
+        "oneofIndex": 7,
+        "proto3Optional": true,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "cls",
+        "number": 13,
+        "type": 3,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "active_profile",
+        "number": 14,
+        "oneofIndex": 8,
+        "proto3Optional": true,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "conversation_group_id",
+        "number": 15,
+        "oneofIndex": 9,
+        "proto3Optional": true,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "sensitivity_level",
+        "number": 16,
+        "oneofIndex": 10,
+        "proto3Optional": true,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.SensitivityLevel"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "side_question_cascade_ids",
+        "number": 17,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "side_question_titles",
+        "number": 18,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.ConversationAnnotations.SideQuestionTitlesEntry"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "permission_preset",
+        "number": 19,
+        "oneofIndex": 11,
+        "proto3Optional": true,
+        "type": 14,
+        "typeName": ".exa.codeium_common_pb.AgentPermissionPreset"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "coordinator",
+        "number": 20,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.CoordinatorSettings"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "plan_execute",
+        "number": 21,
+        "oneofIndex": 12,
+        "proto3Optional": true,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "cli_settings",
+        "number": 22,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.CliSettings"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "project_id",
+        "number": 23,
+        "oneofIndex": 13,
+        "proto3Optional": true,
+        "type": 9,
+        "typeName": ""
+      }
+    ],
+    "name": "ConversationAnnotations",
+    "nested": [
+      {
+        "fields": [
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "key",
+            "number": 1,
+            "type": 9,
+            "typeName": ""
+          },
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "value",
+            "number": 2,
+            "type": 9,
+            "typeName": ""
+          }
+        ],
+        "name": "SideQuestionTitlesEntry",
+        "nested": []
+      }
+    ],
+    "oneofs": [
+      "_title",
+      "_archived",
+      "_starred",
+      "_marked_as_unread",
+      "_group_id",
+      "_group_index",
+      "_group_description",
+      "_pinned",
+      "_active_profile",
+      "_conversation_group_id",
+      "_sensitivity_level",
+      "_permission_preset",
+      "_plan_execute",
+      "_project_id"
+    ]
+  },
+  "exa.jetski_cortex_pb.ConversationAnnotations.SideQuestionTitlesEntry": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "key",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "value",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      }
+    ],
+    "name": "SideQuestionTitlesEntry",
+    "nested": []
+  },
+  "exa.jetski_cortex_pb.CortexTrajectoryStepWithIndex": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "step",
+        "number": 1,
+        "type": 11,
+        "typeName": ".gemini_coder.Step"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "step_index",
+        "number": 2,
+        "type": 13,
+        "typeName": ""
+      }
+    ],
+    "name": "CortexTrajectoryStepWithIndex",
+    "nested": []
+  },
+  "exa.jetski_cortex_pb.Slice": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "start_index",
+        "number": 1,
+        "type": 5,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "end_index_exclusive",
+        "number": 2,
+        "type": 5,
+        "typeName": ""
+      }
+    ],
+    "name": "Slice",
+    "nested": []
+  },
+  "exa.jetski_cortex_pb.StepsUpdate": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "indices",
+        "number": 1,
+        "type": 13,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "steps",
+        "number": 2,
+        "type": 11,
+        "typeName": ".gemini_coder.Step"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "total_length",
+        "number": 3,
+        "type": 13,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "page_bounds",
+        "number": 4,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.Slice"
+      }
+    ],
+    "name": "StepsUpdate",
+    "nested": []
+  },
+  "exa.jetski_cortex_pb.StreamAgentStateUpdatesRequest": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "conversation_id",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "subscriber_id",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "initial_steps_page_bounds",
+        "number": 3,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.Slice"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "trajectory_verbosity",
+        "number": 4,
+        "type": 14,
+        "typeName": ".exa.jetski_cortex_pb.ClientTrajectoryVerbosity"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "initial_generator_metadatas_page_bounds",
+        "number": 5,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.Slice"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "initial_executor_metadatas_page_bounds",
+        "number": 6,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.Slice"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "disable_rehydration",
+        "number": 7,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "enable_latency_telemetry",
+        "number": 8,
+        "type": 8,
+        "typeName": ""
+      }
+    ],
+    "name": "StreamAgentStateUpdatesRequest",
+    "nested": []
+  },
+  "exa.jetski_cortex_pb.StreamAgentStateUpdatesResponse": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "update",
+        "number": 1,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.AgentStateUpdate"
+      }
+    ],
+    "name": "StreamAgentStateUpdatesResponse",
+    "nested": []
+  },
+  "exa.jetski_cortex_pb.TrajectoryFileDiffsUpdate": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "indices",
+        "number": 1,
+        "type": 13,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "trajectory_file_diffs",
+        "number": 2,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.TrajectoryFileDiff"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "total_length",
+        "number": 3,
+        "type": 13,
+        "typeName": ""
+      }
+    ],
+    "name": "TrajectoryFileDiffsUpdate",
+    "nested": []
+  },
+  "exa.jetski_cortex_pb.TrajectoryUpdate": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "steps_update",
+        "number": 1,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.StepsUpdate"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "generator_metadatas_update",
+        "number": 2,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.GeneratorMetadatasUpdate"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "executor_metadatas_update",
+        "number": 3,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.ExecutorMetadatasUpdate"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "trajectory_type",
+        "number": 4,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.CortexTrajectoryType"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "metadata",
+        "number": 5,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexTrajectoryMetadata"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "status",
+        "number": 6,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.CascadeRunStatus"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "last_step_error",
+        "number": 7,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexErrorDetails"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "last_step_type",
+        "number": 8,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.CortexStepType"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "waiting_steps",
+        "number": 9,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.CortexTrajectoryStepWithIndex"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "fully_idle",
+        "number": 10,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "killed",
+        "number": 11,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "parent_references",
+        "number": 12,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexTrajectoryReference"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "battle_mode_infos_update",
+        "number": 13,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.BattleModeInfosUpdate"
+      }
+    ],
+    "name": "TrajectoryUpdate",
+    "nested": []
+  },
+  "exa.language_server_pb.CancelCascadeInvocationRequest": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "cascade_id",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "kill_background_tasks",
+        "number": 2,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "notify_parent",
+        "number": 3,
+        "type": 8,
+        "typeName": ""
+      }
+    ],
+    "name": "CancelCascadeInvocationRequest",
+    "nested": []
+  },
+  "exa.language_server_pb.GetAllCascadeTrajectoriesRequest": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "exclude_subtrajectories",
+        "number": 1,
+        "type": 8,
+        "typeName": ""
+      }
+    ],
+    "name": "GetAllCascadeTrajectoriesRequest",
+    "nested": []
+  },
+  "exa.language_server_pb.GetAllCascadeTrajectoriesResponse": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "trajectory_summaries",
+        "number": 1,
+        "type": 11,
+        "typeName": ".exa.language_server_pb.GetAllCascadeTrajectoriesResponse.TrajectorySummariesEntry"
+      }
+    ],
+    "name": "GetAllCascadeTrajectoriesResponse",
+    "nested": [
+      {
+        "fields": [
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "key",
+            "number": 1,
+            "type": 9,
+            "typeName": ""
+          },
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "value",
+            "number": 2,
+            "type": 11,
+            "typeName": ".exa.jetski_cortex_pb.CascadeTrajectorySummary"
+          }
+        ],
+        "name": "TrajectorySummariesEntry",
+        "nested": []
+      }
+    ]
+  },
+  "exa.language_server_pb.GetAllCascadeTrajectoriesResponse.TrajectorySummariesEntry": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "key",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "value",
+        "number": 2,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.CascadeTrajectorySummary"
+      }
+    ],
+    "name": "TrajectorySummariesEntry",
+    "nested": []
+  },
+  "exa.language_server_pb.GetAvailableModelsRequest": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "force_refresh",
+        "number": 1,
+        "type": 8,
+        "typeName": ""
+      }
+    ],
+    "name": "GetAvailableModelsRequest",
+    "nested": []
+  },
+  "exa.language_server_pb.GetAvailableModelsResponse": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "response",
+        "number": 1,
+        "type": 11,
+        "typeName": ".google.internal.cloud.code.v1internal.FetchAvailableModelsResponse"
+      }
+    ],
+    "name": "GetAvailableModelsResponse",
+    "nested": []
+  },
+  "exa.language_server_pb.GetCascadeTrajectoryRequest": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "cascade_id",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "verbosity",
+        "number": 2,
+        "type": 14,
+        "typeName": ".exa.language_server_pb.ClientTrajectoryVerbosity"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "trajectory_verbosity",
+        "number": 3,
+        "type": 14,
+        "typeName": ".exa.jetski_cortex_pb.ClientTrajectoryVerbosity"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "disable_rehydration",
+        "number": 4,
+        "type": 8,
+        "typeName": ""
+      }
+    ],
+    "name": "GetCascadeTrajectoryRequest",
+    "nested": []
+  },
+  "exa.language_server_pb.GetCascadeTrajectoryResponse": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "trajectory",
+        "number": 1,
+        "type": 11,
+        "typeName": ".gemini_coder.Trajectory"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "status",
+        "number": 2,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.CascadeRunStatus"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "num_total_steps",
+        "number": 3,
+        "type": 13,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "num_total_generator_metadata",
+        "number": 4,
+        "type": 13,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "num_total_executor_metadata",
+        "number": 5,
+        "type": 13,
+        "typeName": ""
+      }
+    ],
+    "name": "GetCascadeTrajectoryResponse",
+    "nested": []
+  },
+  "exa.language_server_pb.GetCascadeTrajectoryStepsRequest": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "cascade_id",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "step_offset",
+        "number": 2,
+        "type": 13,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "verbosity",
+        "number": 3,
+        "type": 14,
+        "typeName": ".exa.language_server_pb.ClientTrajectoryVerbosity"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "trajectory_verbosity",
+        "number": 4,
+        "type": 14,
+        "typeName": ".exa.jetski_cortex_pb.ClientTrajectoryVerbosity"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "disable_rehydration",
+        "number": 5,
+        "type": 8,
+        "typeName": ""
+      }
+    ],
+    "name": "GetCascadeTrajectoryStepsRequest",
+    "nested": []
+  },
+  "exa.language_server_pb.GetCascadeTrajectoryStepsResponse": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "steps",
+        "number": 1,
+        "type": 11,
+        "typeName": ".gemini_coder.Step"
+      }
+    ],
+    "name": "GetCascadeTrajectoryStepsResponse",
+    "nested": []
+  },
+  "exa.language_server_pb.HandleCascadeUserInteractionRequest": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "cascade_id",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "interaction",
+        "number": 2,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeUserInteraction"
+      }
+    ],
+    "name": "HandleCascadeUserInteractionRequest",
+    "nested": []
+  },
+  "exa.language_server_pb.JetboxSubscribeToSummariesRequest": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "backend",
+        "number": 2,
+        "type": 14,
+        "typeName": ".exa.project_pb.BackendType"
+      }
+    ],
+    "name": "JetboxSubscribeToSummariesRequest",
+    "nested": []
+  },
+  "exa.language_server_pb.JetboxSubscribeToSummariesResponse": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "updates",
+        "number": 1,
+        "type": 11,
+        "typeName": ".exa.language_server_pb.JetboxSubscribeToSummariesResponse.UpdatesEntry"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "deletes",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      }
+    ],
+    "name": "JetboxSubscribeToSummariesResponse",
+    "nested": [
+      {
+        "fields": [
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "key",
+            "number": 1,
+            "type": 9,
+            "typeName": ""
+          },
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "value",
+            "number": 2,
+            "type": 11,
+            "typeName": ".exa.jetski_cortex_pb.CascadeTrajectorySummary"
+          }
+        ],
+        "name": "UpdatesEntry",
+        "nested": []
+      }
+    ]
+  },
+  "exa.language_server_pb.JetboxSubscribeToSummariesResponse.UpdatesEntry": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "key",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "value",
+        "number": 2,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.CascadeTrajectorySummary"
+      }
+    ],
+    "name": "UpdatesEntry",
+    "nested": []
+  },
+  "exa.language_server_pb.ListProjectsRequest": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "backend",
+        "number": 1,
+        "type": 14,
+        "typeName": ".exa.project_pb.BackendType"
+      }
+    ],
+    "name": "ListProjectsRequest",
+    "nested": []
+  },
+  "exa.language_server_pb.ListProjectsResponse": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "project_ids",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      }
+    ],
+    "name": "ListProjectsResponse",
+    "nested": []
+  },
+  "exa.language_server_pb.ProjectEnvironmentConfig": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "project_id",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "environment_id",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "new_environment_args",
+        "number": 3,
+        "type": 11,
+        "typeName": ".exa.language_server_pb.NewEnvironmentArgs"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "default_project_environment",
+        "number": 4,
+        "type": 11,
+        "typeName": ".exa.language_server_pb.DefaultProjectEnvironment"
+      }
+    ],
+    "name": "ProjectEnvironmentConfig",
+    "nested": []
+  },
+  "exa.language_server_pb.ReadFileRequest": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "uri",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "conversation_id",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "user_initiated",
+        "number": 3,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "offset",
+        "number": 4,
+        "type": 3,
+        "typeName": ""
+      }
+    ],
+    "name": "ReadFileRequest",
+    "nested": []
+  },
+  "exa.language_server_pb.ReadFileResponse": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "content",
+        "number": 1,
+        "type": 12,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "language",
+        "number": 2,
+        "type": 14,
+        "typeName": ".exa.codeium_common_pb.Language"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "truncated",
+        "number": 3,
+        "type": 8,
+        "typeName": ""
+      }
+    ],
+    "name": "ReadFileResponse",
+    "nested": []
+  },
+  "exa.language_server_pb.ReadProjectsRequest": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "ids",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      }
+    ],
+    "name": "ReadProjectsRequest",
+    "nested": []
+  },
+  "exa.language_server_pb.ReadProjectsResponse": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "projects",
+        "number": 1,
+        "type": 11,
+        "typeName": ".exa.project_pb.Project"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "not_found_ids",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "failed_ids",
+        "number": 3,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "error_messages",
+        "number": 4,
+        "type": 11,
+        "typeName": ".exa.language_server_pb.ReadProjectsResponse.ErrorMessagesEntry"
+      }
+    ],
+    "name": "ReadProjectsResponse",
+    "nested": [
+      {
+        "fields": [
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "key",
+            "number": 1,
+            "type": 9,
+            "typeName": ""
+          },
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "value",
+            "number": 2,
+            "type": 9,
+            "typeName": ""
+          }
+        ],
+        "name": "ErrorMessagesEntry",
+        "nested": []
+      }
+    ]
+  },
+  "exa.language_server_pb.ReadProjectsResponse.ErrorMessagesEntry": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "key",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "value",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      }
+    ],
+    "name": "ErrorMessagesEntry",
+    "nested": []
+  },
+  "exa.language_server_pb.RetrieveUserQuotaSummaryRequest": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "request",
+        "number": 1,
+        "type": 11,
+        "typeName": ".google.internal.cloud.code.v1internal.RetrieveUserQuotaSummaryRequest"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "force_refresh",
+        "number": 2,
+        "type": 8,
+        "typeName": ""
+      }
+    ],
+    "name": "RetrieveUserQuotaSummaryRequest",
+    "nested": []
+  },
+  "exa.language_server_pb.RetrieveUserQuotaSummaryResponse": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "response",
+        "number": 1,
+        "type": 11,
+        "typeName": ".google.internal.cloud.code.v1internal.RetrieveUserQuotaSummaryResponse"
+      }
+    ],
+    "name": "RetrieveUserQuotaSummaryResponse",
+    "nested": []
+  },
+  "exa.language_server_pb.SendUserCascadeMessageRequest": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "metadata",
+        "number": 3,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.Metadata"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "cascade_id",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "items",
+        "number": 2,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.TextOrScopeItem"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "images",
+        "number": 6,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.ImageData"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "artifact_comments",
+        "number": 10,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.ArtifactComment"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "file_diff_comments",
+        "number": 12,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.FileDiffComment"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "file_comments",
+        "number": 13,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.FileComment"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "media",
+        "number": 14,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.Media"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "cascade_config",
+        "number": 5,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CascadeConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "custom_agent_spec",
+        "number": 19,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CustomAgentSpec"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "active_profile",
+        "number": 23,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "user_identity",
+        "number": 24,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.UserIdentity"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "experiment_config",
+        "number": 4,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.ExperimentConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "blocking",
+        "number": 8,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "additional_steps",
+        "number": 9,
+        "type": 11,
+        "typeName": ".gemini_coder.Step"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "client_type",
+        "number": 11,
+        "type": 14,
+        "typeName": ".exa.chat_client_server_pb.ChatClientRequestStreamClientType"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "propagate_error",
+        "number": 16,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "planner_response",
+        "number": 17,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepPlannerResponse"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "continue_after_injection",
+        "number": 20,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "message_origin",
+        "number": 18,
+        "type": 14,
+        "typeName": ".exa.language_server_pb.AgentMessageOrigin"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "tags",
+        "number": 21,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "delivery_strategy",
+        "number": 22,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.MessageDeliveryStrategy"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "editor_state",
+        "number": 25,
+        "type": 11,
+        "typeName": ".exa.language_server_pb.EditorState"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "custom_extensions",
+        "number": 27,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CustomExtensions"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "remote_control_details",
+        "number": 26,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.RemoteControlDetails"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "sender_window_id",
+        "number": 28,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "client_message_id",
+        "number": 29,
+        "type": 9,
+        "typeName": ""
+      }
+    ],
+    "name": "SendUserCascadeMessageRequest",
+    "nested": []
+  },
+  "exa.language_server_pb.StartCascadeRequest": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "base_trajectory_identifier",
+        "number": 3,
+        "type": 11,
+        "typeName": ".exa.jetski_cortex_pb.BaseTrajectoryIdentifier"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "source_metadata",
+        "number": 13,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.SourceMetadata"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "source",
+        "number": 4,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.CortexTrajectorySource"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "trajectory_type",
+        "number": 5,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.CortexTrajectoryType"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "agent_script_item",
+        "number": 6,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.AgentScriptItem"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "requested_model",
+        "number": 14,
+        "type": 14,
+        "typeName": ".exa.codeium_common_pb.Model"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "cascade_id",
+        "number": 7,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "workspace_uris",
+        "number": 8,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "override_workspace_uris",
+        "number": 9,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "parent_conversation_id",
+        "number": 12,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "subagent_descriptor",
+        "number": 21,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.SubagentDescriptor"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "citc_workspace_details",
+        "number": 10,
+        "type": 11,
+        "typeName": ".exa.language_server_pb.StartCascadeRequest.CitcWorkspaceDetailsEntry"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "custom_agent_spec",
+        "number": 11,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CustomAgentSpec"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "project_env_config",
+        "number": 17,
+        "type": 11,
+        "typeName": ".exa.language_server_pb.ProjectEnvironmentConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "tags",
+        "number": 18,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "active_profile",
+        "number": 19,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "agent_path",
+        "number": 20,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "remote_control_details",
+        "number": 22,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.RemoteControlDetails"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "backend",
+        "number": 24,
+        "type": 14,
+        "typeName": ".exa.project_pb.BackendType"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "cloud_options",
+        "number": 23,
+        "type": 11,
+        "typeName": ".exa.language_server_pb.StartCascadeRequest.CloudOptions"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "interaction_mode",
+        "number": 25,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.InteractionMode"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "metadata",
+        "number": 1,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.Metadata"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "experiment_config",
+        "number": 2,
+        "type": 11,
+        "typeName": ".exa.codeium_common_pb.ExperimentConfig"
+      }
+    ],
+    "name": "StartCascadeRequest",
+    "nested": [
+      {
+        "fields": [
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "username",
+            "number": 1,
+            "type": 9,
+            "typeName": ""
+          },
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "citc_alias",
+            "number": 2,
+            "type": 9,
+            "typeName": ""
+          },
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "citc_id",
+            "number": 3,
+            "type": 3,
+            "typeName": ""
+          }
+        ],
+        "name": "CitcWorkspaceDetails",
+        "nested": []
+      },
+      {
+        "fields": [
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "key",
+            "number": 1,
+            "type": 9,
+            "typeName": ""
+          },
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "value",
+            "number": 2,
+            "type": 11,
+            "typeName": ".exa.language_server_pb.StartCascadeRequest.CitcWorkspaceDetails"
+          }
+        ],
+        "name": "CitcWorkspaceDetailsEntry",
+        "nested": []
+      },
+      {
+        "fields": [
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "environment_type",
+            "number": 1,
+            "type": 14,
+            "typeName": ".exa.language_server_pb.StartCascadeRequest.CloudOptions.EnvironmentType"
+          },
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "capsule_id",
+            "number": 2,
+            "type": 9,
+            "typeName": ""
+          },
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "execution_identity",
+            "number": 3,
+            "type": 9,
+            "typeName": ""
+          }
+        ],
+        "name": "CloudOptions",
+        "nested": []
+      }
+    ]
+  },
+  "exa.language_server_pb.StartCascadeRequest.CitcWorkspaceDetails": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "username",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "citc_alias",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "citc_id",
+        "number": 3,
+        "type": 3,
+        "typeName": ""
+      }
+    ],
+    "name": "CitcWorkspaceDetails",
+    "nested": []
+  },
+  "exa.language_server_pb.StartCascadeRequest.CitcWorkspaceDetailsEntry": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "key",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "value",
+        "number": 2,
+        "type": 11,
+        "typeName": ".exa.language_server_pb.StartCascadeRequest.CitcWorkspaceDetails"
+      }
+    ],
+    "name": "CitcWorkspaceDetailsEntry",
+    "nested": []
+  },
+  "exa.language_server_pb.StartCascadeRequest.CloudOptions": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "environment_type",
+        "number": 1,
+        "type": 14,
+        "typeName": ".exa.language_server_pb.StartCascadeRequest.CloudOptions.EnvironmentType"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "capsule_id",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "execution_identity",
+        "number": 3,
+        "type": 9,
+        "typeName": ""
+      }
+    ],
+    "name": "CloudOptions",
+    "nested": []
+  },
+  "exa.language_server_pb.StartCascadeResponse": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "cascade_id",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "project_env_info",
+        "number": 2,
+        "type": 11,
+        "typeName": ".exa.language_server_pb.ProjectEnvironmentInfo"
+      }
+    ],
+    "name": "StartCascadeResponse",
+    "nested": []
+  },
+  "exa.project_pb.Environment": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "id",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "name",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "resources",
+        "number": 3,
+        "type": 11,
+        "typeName": ".exa.project_pb.Resources"
+      }
+    ],
+    "name": "Environment",
+    "nested": []
+  },
+  "exa.project_pb.Environments": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "environments",
+        "number": 1,
+        "type": 11,
+        "typeName": ".exa.project_pb.Environment"
+      }
+    ],
+    "name": "Environments",
+    "nested": []
+  },
+  "exa.project_pb.GitFolder": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "folder_uri",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "default_branch",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "allow_write",
+        "number": 3,
+        "type": 8,
+        "typeName": ""
+      }
+    ],
+    "name": "GitFolder",
+    "nested": []
+  },
+  "exa.project_pb.Project": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "id",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "name",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "project_conversations",
+        "number": 8,
+        "type": 11,
+        "typeName": ".exa.project_pb.ProjectConversations"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "project_resources",
+        "number": 6,
+        "type": 11,
+        "typeName": ".exa.project_pb.Resources"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "environments",
+        "number": 7,
+        "type": 11,
+        "typeName": ".exa.project_pb.Environments"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "permission_grants",
+        "number": 9,
+        "type": 11,
+        "typeName": ".exa.project_pb.PermissionGrants"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "settings",
+        "number": 10,
+        "type": 11,
+        "typeName": ".exa.project_pb.ProjectSettings"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "updated_at",
+        "number": 11,
+        "type": 11,
+        "typeName": ".google.protobuf.Timestamp"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "is_workspace_only",
+        "number": 12,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "archived",
+        "number": 13,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "backend_type",
+        "number": 14,
+        "type": 14,
+        "typeName": ".exa.project_pb.BackendType"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "coordinator",
+        "number": 15,
+        "type": 11,
+        "typeName": ".exa.project_pb.CoordinatorConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "sidecar",
+        "number": 16,
+        "type": 11,
+        "typeName": ".exa.project_pb.SidecarProjectConfig"
+      }
+    ],
+    "name": "Project",
+    "nested": []
+  },
+  "exa.project_pb.ProjectConversation": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "conversation_id",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "environment_id",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      }
+    ],
+    "name": "ProjectConversation",
+    "nested": []
+  },
+  "exa.project_pb.ProjectConversations": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "conversations",
+        "number": 1,
+        "type": 11,
+        "typeName": ".exa.project_pb.ProjectConversation"
+      }
+    ],
+    "name": "ProjectConversations",
+    "nested": []
+  },
+  "exa.project_pb.Resource": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "folder_uri",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "google3",
+        "number": 2,
+        "type": 11,
+        "typeName": ".exa.project_pb.Google3"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "git_folder",
+        "number": 3,
+        "type": 11,
+        "typeName": ".exa.project_pb.GitFolder"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "remote_resource",
+        "number": 4,
+        "type": 11,
+        "typeName": ".exa.project_pb.RemoteResource"
+      }
+    ],
+    "name": "Resource",
+    "nested": []
+  },
+  "exa.project_pb.Resources": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "resources",
+        "number": 1,
+        "type": 11,
+        "typeName": ".exa.project_pb.Resource"
+      }
+    ],
+    "name": "Resources",
+    "nested": []
+  },
+  "gemini_coder.Step": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "type",
+        "number": 1,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.CortexStepType"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "status",
+        "number": 4,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.CortexStepStatus"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "metadata",
+        "number": 5,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepMetadata"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "error",
+        "number": 31,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexErrorDetails"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "permissions",
+        "number": 133,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.TrajectoryPermissions"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "task_details",
+        "number": 148,
+        "type": 11,
+        "typeName": ".gemini_coder.TaskDetails"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "custom_extensions",
+        "number": 158,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CustomExtensions"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "requested_interaction",
+        "number": 56,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.RequestedInteraction"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "completed_interactions",
+        "number": 147,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CompletedInteraction"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "generic",
+        "number": 140,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepGeneric"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "finish",
+        "number": 12,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepFinish"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "code_action",
+        "number": 10,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepCodeAction"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "git_commit",
+        "number": 11,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepGitCommit"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "grep_search",
+        "number": 13,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepGrepSearch"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "error_message",
+        "number": 24,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepErrorMessage"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "run_command",
+        "number": 28,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepRunCommand"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "find",
+        "number": 34,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepFind"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "suggested_responses",
+        "number": 36,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepSuggestedResponses"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "command_status",
+        "number": 37,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepCommandStatus"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "read_url_content",
+        "number": 40,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepReadUrlContent"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "search_web",
+        "number": 42,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepSearchWeb"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "mcp_tool",
+        "number": 47,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepMcpTool"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "clipboard",
+        "number": 55,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepClipboard"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "list_resources",
+        "number": 62,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepListResources"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "read_resource",
+        "number": 63,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepReadResource"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "lint_diff",
+        "number": 64,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepLintDiff"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "code_search",
+        "number": 85,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepCodeSearch"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "code_acknowledgement",
+        "number": 95,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepCodeAcknowledgement"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "internal_search",
+        "number": 96,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepInternalSearch"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "generate_image",
+        "number": 104,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepGenerateImage"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "conversation_history",
+        "number": 111,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepConversationHistory"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "knowledge_artifacts",
+        "number": 112,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepKnowledgeArtifacts"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "send_command_input",
+        "number": 113,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepSendCommandInput"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "system_message",
+        "number": 114,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepSystemMessage"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "wait",
+        "number": 115,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepWait"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "ki_insertion",
+        "number": 129,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepKIInsertion"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "invoke_subagent",
+        "number": 143,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepInvokeSubagent"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "rpc_action",
+        "number": 152,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepRPCAction"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "ask_question",
+        "number": 154,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepAskQuestion"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "directory_rules",
+        "number": 156,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepDirectoryRules"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "tool_search",
+        "number": 157,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepToolSearch"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "execute_notebook",
+        "number": 150,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepExecuteNotebook"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "read_notebook",
+        "number": 144,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepReadNotebook"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "edit_notebook",
+        "number": 141,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepEditNotebook"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "compile_applet",
+        "number": 106,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepCompileApplet"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "install_applet_dependencies",
+        "number": 107,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepInstallAppletDependencies"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "install_applet_package",
+        "number": 108,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepInstallAppletPackage"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "restart_dev_server",
+        "number": 123,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepRestartDevServer"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "lint_applet",
+        "number": 126,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepLintApplet"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "shell_exec",
+        "number": 127,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepShellExec"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "write_blob",
+        "number": 142,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepWriteBlob"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "set_up_firebase",
+        "number": 121,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepSetUpFirebase"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "deploy_firebase",
+        "number": 124,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepDeployFirebase"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "set_up_cloudsql",
+        "number": 149,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepSetUpCloudSql"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "cloudsql_update_schema",
+        "number": 151,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepCloudSQLSchemaUpdate"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "cloudsql_execute_sql",
+        "number": 153,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepCloudSQLExecuteSQL"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "agency_tool_call",
+        "number": 116,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepAgencyToolCall"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "cider_agent_dummy",
+        "number": 117,
+        "type": 11,
+        "typeName": ".devtools.cider.agent.trajectory_steps.DummyStep"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "propose_ai_comments",
+        "number": 145,
+        "type": 11,
+        "typeName": ".devtools.cider.agent.trajectory_steps.ProposeAICommentsStep"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "start_code_review",
+        "number": 146,
+        "type": 11,
+        "typeName": ".devtools.cider.agent.trajectory_steps.StartCodeReviewStep"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "build_cleaner",
+        "number": 118,
+        "type": 11,
+        "typeName": ".devtools.cider.agent.trajectory_steps.BuildCleanerStep"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "blaze_build_targets",
+        "number": 119,
+        "type": 11,
+        "typeName": ".devtools.cider.agent.trajectory_steps.BuildTargetsStep"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "blaze_test_targets",
+        "number": 120,
+        "type": 11,
+        "typeName": ".devtools.cider.agent.trajectory_steps.TestTargetsStep"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "moma",
+        "number": 122,
+        "type": 11,
+        "typeName": ".devtools.cider.agent.trajectory_steps.MomaStep"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "retrieve_content",
+        "number": 130,
+        "type": 11,
+        "typeName": ".devtools.cider.agent.trajectory_steps.RetrieveContentStep"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "critique",
+        "number": 131,
+        "type": 11,
+        "typeName": ".devtools.cider.agent.trajectory_steps.CritiqueStep"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "findings",
+        "number": 132,
+        "type": 11,
+        "typeName": ".devtools.cider.agent.trajectory_steps.FindingsStep"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "user_input",
+        "number": 19,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepUserInput"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "planner_response",
+        "number": 20,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepPlannerResponse"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "view_file",
+        "number": 14,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepViewFile"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "list_directory",
+        "number": 15,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepListDirectory"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "delete_directory",
+        "number": 105,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepDeleteDirectory"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "checkpoint",
+        "number": 30,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepCheckpoint"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "file_change",
+        "number": 98,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepFileChange"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "move",
+        "number": 100,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepMove"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "dummy",
+        "number": 7,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepDummy"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "mquery",
+        "number": 9,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepMquery"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "compile",
+        "number": 16,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepCompile"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "view_code_item",
+        "number": 22,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepViewCodeItem"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "view_content_chunk",
+        "number": 41,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepViewContentChunk"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "view_file_outline",
+        "number": 58,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepViewFileOutline"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "trajectory_search",
+        "number": 72,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepTrajectorySearch"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "task_boundary",
+        "number": 93,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepTaskBoundary"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "notify_user",
+        "number": 94,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepNotifyUser"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "ephemeral_message",
+        "number": 103,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepEphemeralMessage"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "workspace_api",
+        "number": 136,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepWorkspaceAPI"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "plan_input",
+        "number": 8,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepPlanInput"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "file_breakdown",
+        "number": 21,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepFileBreakdown"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "write_to_file",
+        "number": 23,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepWriteToFile"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "propose_code",
+        "number": 32,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepProposeCode"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "search_knowledge_base",
+        "number": 35,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepSearchKnowledgeBase"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "lookup_knowledge_base",
+        "number": 39,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepLookupKnowledgeBase"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "manager_feedback",
+        "number": 48,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepManagerFeedback"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "tool_call_proposal",
+        "number": 49,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepToolCallProposal"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "tool_call_choice",
+        "number": 50,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepToolCallChoice"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "trajectory_choice",
+        "number": 52,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepTrajectoryChoice"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "check_deploy_status",
+        "number": 59,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepCheckDeployStatus"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "post_pr_review",
+        "number": 60,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepPostPrReview"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "find_all_references",
+        "number": 65,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepFindAllReferences"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "brain_update",
+        "number": 66,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepBrainUpdate"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "read_terminal",
+        "number": 77,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepReadTerminal"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "run_extension_code",
+        "number": 68,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepRunExtensionCode"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "proposal_feedback",
+        "number": 71,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepProposalFeedback"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "retrieve_memory",
+        "number": 43,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepRetrieveMemory"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "memory",
+        "number": 38,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepMemory"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "open_browser_url",
+        "number": 67,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepOpenBrowserUrl"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "execute_browser_javascript",
+        "number": 73,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepExecuteBrowserJavaScript"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "list_browser_pages",
+        "number": 74,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepListBrowserPages"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "capture_browser_screenshot",
+        "number": 75,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepCaptureBrowserScreenshot"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "click_browser_pixel",
+        "number": 76,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepClickBrowserPixel"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "capture_browser_console_logs",
+        "number": 78,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepCaptureBrowserConsoleLogs"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "read_browser_page",
+        "number": 79,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepReadBrowserPage"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "browser_get_dom",
+        "number": 80,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepBrowserGetDom"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "browser_input",
+        "number": 86,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepBrowserInput"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "browser_move_mouse",
+        "number": 87,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepBrowserMoveMouse"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "browser_select_option",
+        "number": 88,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepBrowserSelectOption"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "browser_scroll_up",
+        "number": 89,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepBrowserScrollUp"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "browser_scroll_down",
+        "number": 90,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepBrowserScrollDown"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "browser_click_element",
+        "number": 91,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepBrowserClickElement"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "browser_list_network_requests",
+        "number": 137,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepBrowserListNetworkRequests"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "browser_get_network_request",
+        "number": 138,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepBrowserGetNetworkRequest"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "browser_press_key",
+        "number": 92,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepBrowserPressKey"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "browser_subagent",
+        "number": 97,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepBrowserSubagent"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "knowledge_generation",
+        "number": 102,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepKnowledgeGeneration"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "browser_scroll",
+        "number": 101,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepBrowserScroll"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "browser_resize_window",
+        "number": 109,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepBrowserResizeWindow"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "browser_drag_pixel_to_pixel",
+        "number": 110,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepBrowserDragPixelToPixel"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "browser_mouse_wheel",
+        "number": 125,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepBrowserMouseWheel"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "browser_mouse_up",
+        "number": 134,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepBrowserMouseUp"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "browser_mouse_down",
+        "number": 135,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepBrowserMouseDown"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "browser_refresh_page",
+        "number": 139,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepBrowserRefreshPage"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "attachments",
+        "number": 155,
+        "type": 11,
+        "typeName": ".google.protobuf.Any"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "user_annotations",
+        "number": 69,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.UserStepAnnotations"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "subtrajectory",
+        "number": 6,
+        "type": 11,
+        "typeName": ".gemini_coder.Trajectory"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "generic_step",
+        "number": 159,
+        "type": 11,
+        "typeName": ".gemini_coder.Step"
+      }
+    ],
+    "name": "Step",
+    "nested": []
+  },
+  "gemini_coder.Trajectory": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "trajectory_id",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "cascade_id",
+        "number": 6,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "trajectory_type",
+        "number": 4,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.CortexTrajectoryType"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "steps",
+        "number": 2,
+        "type": 11,
+        "typeName": ".gemini_coder.Step"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "parent_references",
+        "number": 5,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexTrajectoryReference"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "generator_metadata",
+        "number": 3,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexStepGeneratorMetadata"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "executor_metadatas",
+        "number": 9,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.ExecutorMetadata"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "source",
+        "number": 8,
+        "type": 14,
+        "typeName": ".exa.cortex_pb.CortexTrajectorySource"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "metadata",
+        "number": 7,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.CortexTrajectoryMetadata"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "battle_mode_infos",
+        "number": 10,
+        "type": 11,
+        "typeName": ".exa.cortex_pb.BattleModeInfo"
+      }
+    ],
+    "name": "Trajectory",
+    "nested": []
+  },
+  "google.internal.cloud.code.v1internal.FetchAvailableModelsResponse": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "models",
+        "number": 1,
+        "type": 11,
+        "typeName": ".google.internal.cloud.code.v1internal.FetchAvailableModelsResponse.ModelsEntry"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "default_agent_model_id",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "agent_model_sorts",
+        "number": 3,
+        "type": 11,
+        "typeName": ".google.internal.cloud.code.v1internal.ModelSort"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "command_model_ids",
+        "number": 4,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "tab_model_ids",
+        "number": 5,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "image_generation_model_ids",
+        "number": 6,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "mquery_model_ids",
+        "number": 7,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "web_search_model_ids",
+        "number": 8,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "commit_message_model_ids",
+        "number": 10,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "deprecated_model_ids",
+        "number": 9,
+        "type": 11,
+        "typeName": ".google.internal.cloud.code.v1internal.FetchAvailableModelsResponse.DeprecatedModelIdsEntry"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "audio_transcription_model_ids",
+        "number": 11,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "battle_mode_model_sorts",
+        "number": 12,
+        "type": 11,
+        "typeName": ".google.internal.cloud.code.v1internal.ModelSort"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "tiered_model_ids",
+        "number": 14,
+        "type": 11,
+        "typeName": ".google.internal.cloud.code.v1internal.TieredModelConfig"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "experiment_ids",
+        "number": 13,
+        "type": 5,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "shared_model_experiments",
+        "number": 15,
+        "type": 11,
+        "typeName": ".google.internal.cloud.code.v1internal.FetchAvailableModelsResponse.SharedModelExperimentsEntry"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "grouped_models",
+        "number": 16,
+        "type": 11,
+        "typeName": ".google.internal.cloud.code.v1internal.FetchAvailableModelsResponse.GroupedModelsEntry"
+      }
+    ],
+    "name": "FetchAvailableModelsResponse",
+    "nested": [
+      {
+        "fields": [
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "key",
+            "number": 1,
+            "type": 9,
+            "typeName": ""
+          },
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "value",
+            "number": 2,
+            "type": 11,
+            "typeName": ".google.internal.cloud.code.v1internal.ModelDetails"
+          }
+        ],
+        "name": "ModelsEntry",
+        "nested": []
+      },
+      {
+        "fields": [
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "key",
+            "number": 1,
+            "type": 9,
+            "typeName": ""
+          },
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "value",
+            "number": 2,
+            "type": 11,
+            "typeName": ".google.internal.cloud.code.v1internal.DeprecatedModelReroutingInfo"
+          }
+        ],
+        "name": "DeprecatedModelIdsEntry",
+        "nested": []
+      },
+      {
+        "fields": [
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "key",
+            "number": 1,
+            "type": 9,
+            "typeName": ""
+          },
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "value",
+            "number": 2,
+            "type": 11,
+            "typeName": ".google.internal.cloud.code.v1internal.ModelExperiments"
+          }
+        ],
+        "name": "SharedModelExperimentsEntry",
+        "nested": []
+      },
+      {
+        "fields": [
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "key",
+            "number": 1,
+            "type": 9,
+            "typeName": ""
+          },
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "value",
+            "number": 2,
+            "type": 11,
+            "typeName": ".google.internal.cloud.code.v1internal.ModelVariantList"
+          }
+        ],
+        "name": "GroupedModelsEntry",
+        "nested": []
+      }
+    ]
+  },
+  "google.internal.cloud.code.v1internal.FetchAvailableModelsResponse.DeprecatedModelIdsEntry": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "key",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "value",
+        "number": 2,
+        "type": 11,
+        "typeName": ".google.internal.cloud.code.v1internal.DeprecatedModelReroutingInfo"
+      }
+    ],
+    "name": "DeprecatedModelIdsEntry",
+    "nested": []
+  },
+  "google.internal.cloud.code.v1internal.FetchAvailableModelsResponse.GroupedModelsEntry": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "key",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "value",
+        "number": 2,
+        "type": 11,
+        "typeName": ".google.internal.cloud.code.v1internal.ModelVariantList"
+      }
+    ],
+    "name": "GroupedModelsEntry",
+    "nested": []
+  },
+  "google.internal.cloud.code.v1internal.FetchAvailableModelsResponse.ModelsEntry": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "key",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "value",
+        "number": 2,
+        "type": 11,
+        "typeName": ".google.internal.cloud.code.v1internal.ModelDetails"
+      }
+    ],
+    "name": "ModelsEntry",
+    "nested": []
+  },
+  "google.internal.cloud.code.v1internal.FetchAvailableModelsResponse.SharedModelExperimentsEntry": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "key",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "value",
+        "number": 2,
+        "type": 11,
+        "typeName": ".google.internal.cloud.code.v1internal.ModelExperiments"
+      }
+    ],
+    "name": "SharedModelExperimentsEntry",
+    "nested": []
+  },
+  "google.internal.cloud.code.v1internal.ModelDetails": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "display_name",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "supports_images",
+        "number": 2,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "supports_thinking",
+        "number": 3,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "thinking_budget",
+        "number": 4,
+        "type": 5,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "min_thinking_budget",
+        "number": 5,
+        "type": 5,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "recommended",
+        "number": 6,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "max_tokens",
+        "number": 7,
+        "type": 5,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "max_output_tokens",
+        "number": 8,
+        "type": 5,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "tokenizer_type",
+        "number": 9,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "quota_info",
+        "number": 10,
+        "type": 11,
+        "typeName": ".google.internal.cloud.code.v1internal.QuotaInfo"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "beta_warning_message",
+        "number": 11,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "beta",
+        "number": 12,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "disabled",
+        "number": 13,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "description",
+        "number": 14,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "model",
+        "number": 15,
+        "type": 14,
+        "typeName": ".exa.codeium_common_pb.Model"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "api_provider",
+        "number": 16,
+        "type": 14,
+        "typeName": ".exa.codeium_common_pb.APIProvider"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "model_provider",
+        "number": 17,
+        "type": 14,
+        "typeName": ".exa.codeium_common_pb.ModelProvider"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "supports_cumulative_context",
+        "number": 18,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "tab_jump_print_line_range",
+        "number": 19,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "supports_estimate_token_counter",
+        "number": 20,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "is_internal",
+        "number": 21,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "add_cursor_to_find_replace_target",
+        "number": 22,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "prompt_templater_type",
+        "number": 23,
+        "type": 14,
+        "typeName": ".exa.codeium_common_pb.PromptTemplaterType"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "tool_formatter_type",
+        "number": 24,
+        "type": 14,
+        "typeName": ".exa.codeium_common_pb.ToolFormatterType"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "supports_raw_thinking",
+        "number": 25,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "supports_video",
+        "number": 26,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "supports_pdf",
+        "number": 27,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "requires_lead_in_generation",
+        "number": 28,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "tag_title",
+        "number": 29,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "tag_description",
+        "number": 30,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "requires_no_xml_tool_examples",
+        "number": 31,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "supported_mime_types",
+        "number": 32,
+        "type": 11,
+        "typeName": ".google.internal.cloud.code.v1internal.ModelDetails.SupportedMimeTypesEntry"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "requires_image_output_outside_function_responses",
+        "number": 33,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "preview",
+        "number": 34,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "thinking_level",
+        "number": 35,
+        "type": 5,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "tool_response_key",
+        "number": 36,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "model_experiments",
+        "number": 37,
+        "type": 11,
+        "typeName": ".google.internal.cloud.code.v1internal.ModelExperiments"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "supports_thought_circulation",
+        "number": 38,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "vertex_model_id",
+        "number": 39,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "supports_deferred_tool_loading",
+        "number": 40,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "model_url",
+        "number": 41,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "supports_adaptive_thinking",
+        "number": 42,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "ignore_experiment_names",
+        "number": 43,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "beyond_model_info",
+        "number": 44,
+        "type": 11,
+        "typeName": ".google.internal.cloud.code.v1internal.BeyondModelInfo"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "supports_model_info_override",
+        "number": 45,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "model_experiment_ids",
+        "number": 46,
+        "type": 9,
+        "typeName": ""
+      }
+    ],
+    "name": "ModelDetails",
+    "nested": [
+      {
+        "fields": [
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "key",
+            "number": 1,
+            "type": 9,
+            "typeName": ""
+          },
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "value",
+            "number": 2,
+            "type": 8,
+            "typeName": ""
+          }
+        ],
+        "name": "SupportedMimeTypesEntry",
+        "nested": []
+      }
+    ]
+  },
+  "google.internal.cloud.code.v1internal.ModelDetails.SupportedMimeTypesEntry": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "key",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "value",
+        "number": 2,
+        "type": 8,
+        "typeName": ""
+      }
+    ],
+    "name": "SupportedMimeTypesEntry",
+    "nested": []
+  },
+  "google.internal.cloud.code.v1internal.ModelGroup": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "display_name",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "model_ids",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      }
+    ],
+    "name": "ModelGroup",
+    "nested": []
+  },
+  "google.internal.cloud.code.v1internal.ModelSort": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "display_name",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "groups",
+        "number": 2,
+        "type": 11,
+        "typeName": ".google.internal.cloud.code.v1internal.ModelGroup"
+      }
+    ],
+    "name": "ModelSort",
+    "nested": []
+  },
+  "google.internal.cloud.code.v1internal.QuotaSummaryBucket": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "bucket_id",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "display_name",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "description",
+        "number": 7,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "window",
+        "number": 3,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "remaining_fraction",
+        "number": 4,
+        "oneofIndex": 0,
+        "type": 2,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "remaining_amount",
+        "number": 5,
+        "oneofIndex": 0,
+        "type": 3,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "disabled",
+        "number": 8,
+        "type": 8,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "reset_time",
+        "number": 6,
+        "type": 11,
+        "typeName": ".google.protobuf.Timestamp"
+      }
+    ],
+    "name": "QuotaSummaryBucket",
+    "nested": [],
+    "oneofs": [
+      "remaining"
+    ]
+  },
+  "google.internal.cloud.code.v1internal.QuotaSummaryGroup": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "display_name",
+        "number": 2,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "description",
+        "number": 3,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "buckets",
+        "number": 1,
+        "type": 11,
+        "typeName": ".google.internal.cloud.code.v1internal.QuotaSummaryBucket"
+      }
+    ],
+    "name": "QuotaSummaryGroup",
+    "nested": []
+  },
+  "google.internal.cloud.code.v1internal.RetrieveUserQuotaSummaryResponse": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "buckets",
+        "number": 1,
+        "type": 11,
+        "typeName": ".google.internal.cloud.code.v1internal.QuotaSummaryBucket"
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "groups",
+        "number": 2,
+        "type": 11,
+        "typeName": ".google.internal.cloud.code.v1internal.QuotaSummaryGroup"
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "description",
+        "number": 3,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 3,
+        "name": "model_availabilities",
+        "number": 4,
+        "type": 11,
+        "typeName": ".google.internal.cloud.code.v1internal.RetrieveUserQuotaSummaryResponse.ModelAvailabilitiesEntry"
+      }
+    ],
+    "name": "RetrieveUserQuotaSummaryResponse",
+    "nested": [
+      {
+        "fields": [
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "key",
+            "number": 1,
+            "type": 9,
+            "typeName": ""
+          },
+          {
+            "jsonName": "",
+            "label": 1,
+            "name": "value",
+            "number": 2,
+            "type": 11,
+            "typeName": ".google.internal.cloud.code.v1internal.QuotaSummaryModelAvailability"
+          }
+        ],
+        "name": "ModelAvailabilitiesEntry",
+        "nested": []
+      }
+    ]
+  },
+  "google.internal.cloud.code.v1internal.RetrieveUserQuotaSummaryResponse.ModelAvailabilitiesEntry": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "key",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "value",
+        "number": 2,
+        "type": 11,
+        "typeName": ".google.internal.cloud.code.v1internal.QuotaSummaryModelAvailability"
+      }
+    ],
+    "name": "ModelAvailabilitiesEntry",
+    "nested": []
+  },
+  "google.protobuf.Any": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "type_url",
+        "number": 1,
+        "type": 9,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "value",
+        "number": 2,
+        "type": 12,
+        "typeName": ""
+      }
+    ],
+    "name": "Any",
+    "nested": []
+  },
+  "google.protobuf.Timestamp": {
+    "fields": [
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "seconds",
+        "number": 1,
+        "type": 3,
+        "typeName": ""
+      },
+      {
+        "jsonName": "",
+        "label": 1,
+        "name": "nanos",
+        "number": 2,
+        "type": 5,
+        "typeName": ""
+      }
+    ],
+    "name": "Timestamp",
+    "nested": []
+  }
+}

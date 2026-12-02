@@ -1,0 +1,54 @@
+# Build products, packages and local verification output
+/build/
+/dist/
+/output/
+/DerivedData/
+.build/
+.swiftpm/
+*.ipa
+*.tipa
+*.xcarchive/
+*.xcresult/
+*.dSYM/
+*.log
+
+# Xcode user state (shared project/scheme and Package.resolved stay tracked)
+**/xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+
+# Operating system / editor / agent state
+.DS_Store
+._*
+.idea/
+.vscode/
+.codex/
+.agents/
+__pycache__/
+*.pyc
+
+# Local notes and historical test exports, not release documentation
+/AntigravityRemote-*Handoff*.md
+/docs/VALIDATION*.md
+!/docs/VALIDATION-0.4.8.md
+/docs/design/screenshots*/
+
+# Credentials, signing material and captured sessions
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.p8
+*.mobileprovision
+*.cer
+*.har
+*.pcap
+*.pcapng
+cookies*.json
+cookies*.txt
+credentials*.json
+service-account*.json
+/Config/Secrets.xcconfig

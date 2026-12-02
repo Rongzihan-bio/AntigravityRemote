@@ -1,0 +1,4 @@
+title = "AntigravityRemote secret scan"
+
+[extend]
+useDefault = true

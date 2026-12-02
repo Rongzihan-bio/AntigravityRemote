@@ -1,0 +1,68 @@
+name: AntigravityRemote
+configFiles:
+  Debug: Config/App.xcconfig
+  Release: Config/App.xcconfig
+options:
+  minimumXcodeGenVersion: 2.38.0
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    CODE_SIGNING_ALLOWED: NO
+    CODE_SIGNING_REQUIRED: NO
+    CODE_SIGN_IDENTITY: ""
+    "CODE_SIGNING_ALLOWED[sdk=iphonesimulator*]": YES
+    "CODE_SIGN_IDENTITY[sdk=iphonesimulator*]": "-"
+    MARKETING_VERSION: "0.4.8"
+    CURRENT_PROJECT_VERSION: "14"
+packages:
+  SwiftProtobuf:
+    url: https://github.com/apple/swift-protobuf.git
+    exactVersion: 1.41.0
+targets:
+  AntigravityRemote:
+    type: application
+    platform: iOS
+    sources:
+      - path: AntigravityRemote
+        excludes: [Info.plist, AntigravityRemote.entitlements]
+    dependencies:
+      - package: SwiftProtobuf
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.local.antigravity.remote
+        PRODUCT_NAME: AntigravityRemote
+        INFOPLIST_FILE: AntigravityRemote/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_ENTITLEMENTS: AntigravityRemote/AntigravityRemote.entitlements
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_USER_SCRIPT_SANDBOXING: YES
+  AntigravityRemoteTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - Tests/Integration
+      - path: Protocol/Fixtures
+        buildPhase: resources
+    dependencies:
+      - target: AntigravityRemote
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.local.antigravity.remote.tests
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  AntigravityRemote:
+    build:
+      targets:
+        AntigravityRemote: all
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - AntigravityRemoteTests
+    archive:
+      config: Release

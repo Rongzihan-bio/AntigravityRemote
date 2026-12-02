@@ -1,0 +1,4 @@
+// Public builds intentionally have no service key.
+// Optional ignored local configuration overrides this empty value.
+AGREMOTE_API_KEY =
+#include? "Secrets.xcconfig"

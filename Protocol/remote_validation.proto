@@ -1,0 +1,137 @@
+syntax = "proto3";
+package agremote.validation;
+
+// Native client wire projections from official Remote web 2.35.1.
+// Local names deliberately differ from the unpublished upstream definitions.
+// Omitted fields remain SwiftProtobuf unknown fields. See Protocol/SOURCES.md.
+message InstanceMetadata { string name = 1; string version = 2; bool supports_chunking = 3; bool webrtc_mesh_ready = 4; }
+message Instance { string uuid = 1; InstanceMetadata metadata = 2; int32 status = 3; }
+message ListInstancesRequest { string project = 1; }
+message ListInstancesResponse { repeated Instance instances = 1; int32 max_connected_instances = 2; }
+message ProxyRequest { string target_instance_uuid = 1; string rpc_path = 2; bytes payload = 3; map<string,string> headers = 4; }
+message ProxyResponse { bytes payload = 1; map<string,string> headers = 2; }
+message RPCStatus { int32 code = 1; string message = 2; }
+
+message ListConversationsRequest { bool exclude_subtrajectories = 1; }
+message ConversationSummary { string summary = 1; uint32 step_count = 2; WireTime last_modified_time = 3; string trajectory_id = 4; int32 status = 5; repeated IndexedStep waiting_steps = 8; repeated Workspace workspaces = 9; ConversationAnnotations annotations = 15; TrajectoryMetadata trajectory_metadata = 17; int32 trajectory_type = 22; }
+message ConversationAnnotations {
+  string title = 1;
+  repeated string side_question_cascade_ids = 17;
+  map<string, string> side_question_titles = 18;
+}
+message TrajectoryMetadata { string parent_conversation_id = 5; repeated string workspace_uris = 7; SourceMetadata source_metadata = 12; bool is_battle_mode_fork = 16; string project_id = 18; string environment_id = 19; }
+message SourceMetadata { bool hide_from_conversation_list = 3; }
+message SummariesRequest { int32 backend = 2; }
+message SummariesResponse { map<string,ConversationSummary> updates = 1; repeated string deletes = 2; }
+message ListConversationsResponse { map<string,ConversationSummary> trajectory_summaries = 1; }
+message HistoryRequest { string cascade_id = 1; int32 verbosity = 2; int32 trajectory_verbosity = 3; bool disable_rehydration = 4; }
+message TextItem { string text = 1; }
+message UserInput { string query = 1; string user_response = 2; repeated TextItem items = 3; repeated ImageData images = 5; repeated Media media = 9; string client_message_id = 19; }
+message PlannerResponse { string response = 1; string modified_response = 8; repeated Media media = 20; }
+message Step { int32 type = 1; int32 status = 4; StepMetadata metadata = 5; UserInput user_input = 19; PlannerResponse planner_response = 20; RunCommand run_command = 28; StepError error = 31; RequestedInteraction requested_interaction = 56; NotifyUser notify_user = 94; GenericStep generic = 140; AskQuestionStep ask_question = 154; Step generic_step = 159; }
+message Trajectory { string trajectory_id = 1; repeated Step steps = 2; string cascade_id = 6; }
+message HistoryResponse { Trajectory trajectory = 1; int32 status = 2; uint32 num_total_steps = 3; }
+message Slice { int32 start_index = 1; int32 end_index_exclusive = 2; }
+message StateRequest { string conversation_id = 1; string subscriber_id = 2; Slice initial_steps_page_bounds = 3; int32 trajectory_verbosity = 4; bool disable_rehydration = 7; }
+message StateUpdate { string conversation_id = 1; string trajectory_id = 2; int32 status = 3; TrajectoryUpdate main_trajectory_update = 7; ArtifactUpdate artifact_snapshots_update = 10; DiffsUpdate trajectory_file_diffs_update = 11; bool fully_idle = 18; }
+message StateResponse { StateUpdate update = 1; }
+
+message Empty {}
+message WireAny { string type_url = 1; bytes value = 2; }
+message GenericStep { GenericResult result = 2; }
+message GenericResult { string result = 1; WireAny payload = 6; }
+message WireTime { int64 seconds = 1; int32 nanos = 2; }
+message Workspace { string workspace_folder_absolute_uri = 1; string git_root_absolute_uri = 2; string branch_name = 4; }
+message IndexedStep { Step step = 1; uint32 step_index = 2; }
+message StepsUpdate { repeated uint32 indices = 1; repeated Step steps = 2; uint32 total_length = 3; Slice page_bounds = 4; }
+message TrajectoryUpdate { StepsUpdate steps_update = 1; int32 status = 6; repeated IndexedStep waiting_steps = 9; bool fully_idle = 10; }
+message HistoryPageRequest { string cascade_id = 1; uint32 step_offset = 2; int32 verbosity = 3; int32 trajectory_verbosity = 4; bool disable_rehydration = 5; }
+message HistoryPageResponse { repeated Step steps = 1; }
+
+message ImageData { string base64_data = 1; string mime_type = 2; string caption = 3; string uri = 4; }
+message Media { string mime_type = 1; bytes inline_data = 2; string description = 4; string uri = 5; bytes thumbnail = 6; string display_name = 9; }
+message RemoteDetails { string user_agent = 1; int32 transport = 2; }
+message ProjectConfig { string project_id = 1; string environment_id = 2; }
+message StartRequest { int32 source = 4; int32 trajectory_type = 5; string cascade_id = 7; repeated string workspace_uris = 8; int32 requested_model = 14; ProjectConfig project_env_config = 17; RemoteDetails remote_control_details = 22; int32 backend = 24; }
+message StartResponse { string cascade_id = 1; }
+message PlannerConfig { int32 plan_model = 1; ModelOrAlias requested_model = 15; string model_name = 28; }
+message ModelOrAlias { int32 model = 1; int32 alias = 2; }
+message CascadeConfig { PlannerConfig planner_config = 1; bool apply_model_default_override = 6; }
+message SendRequest { string cascade_id = 1; repeated TextItem items = 2; CascadeConfig cascade_config = 5; repeated ImageData images = 6; repeated Media media = 14; bool blocking = 8; RemoteDetails remote_control_details = 26; string client_message_id = 29; }
+message StopRequest { string cascade_id = 1; bool kill_background_tasks = 2; bool notify_parent = 3; }
+
+message ModelsRequest { bool force_refresh = 1; }
+message ModelsResponse { AvailableModels response = 1; }
+message AvailableModels { map<string,ModelDetails> models = 1; string default_agent_model_id = 2; repeated ModelSort agent_model_sorts = 3; }
+message ModelDetails { string display_name = 1; bool supports_images = 2; bool recommended = 6; bool disabled = 13; string description = 14; int32 model = 15; }
+message ModelSort { string display_name = 1; repeated ModelGroup groups = 2; }
+message ModelGroup { string display_name = 1; repeated string model_ids = 2; }
+message ListProjectsRequest { int32 backend = 1; }
+message ListProjectsResponse { repeated string project_ids = 1; }
+message ReadProjectsRequest { repeated string ids = 1; }
+message ReadProjectsResponse { repeated Project projects = 1; repeated string not_found_ids = 2; repeated string failed_ids = 3; }
+message Project { string id = 1; string name = 2; Resources project_resources = 6; Environments environments = 7; ProjectConversations project_conversations = 8; bool archived = 13; int32 backend_type = 14; }
+message Resources { repeated Resource resources = 1; }
+message Resource { string folder_uri = 1; GitFolder git_folder = 3; }
+message GitFolder { string folder_uri = 1; }
+message Environments { repeated Environment environments = 1; }
+message Environment { string id = 1; string name = 2; Resources resources = 3; }
+message ProjectConversations { repeated ProjectConversation conversations = 1; }
+message ProjectConversation { string conversation_id = 1; string environment_id = 2; }
+
+message StepMetadata { string execution_id = 12; SourceStep source_trajectory_step_info = 20; string tool_summary = 30; string tool_action = 31; }
+message SourceStep { string trajectory_id = 1; uint32 step_index = 2; string cascade_id = 4; }
+message StepError { string user_error_message = 1; string short_error = 2; }
+message RunCommand { string command = 1; string cwd = 2; repeated string args = 3; int32 exit_code = 6; RunOutput combined_output = 21; string command_line = 23; string proposed_command_line = 25; RunOutput combined_output_snapshot = 26; }
+message RunOutput { string full = 1; string truncated = 2; }
+message NotifyUser { repeated string review_absolute_uris = 1; string notification_content = 2; bool is_blocking = 3; string diffs_uri = 6; }
+message RequestedInteraction {
+  oneof kind {
+    Empty run_command = 3;
+    FilePermissionSpec file_permission = 19;
+    PermissionSpec permission = 21;
+    AskQuestionSpec ask_question = 22;
+    Empty approval_interaction = 23;
+  }
+}
+message PermissionResource { string action = 1; string target = 2; }
+message PermissionSpec { PermissionResource resource = 1; string reason = 4; string action_description = 5; repeated int32 approval_scope_filter = 8; }
+message FilePermissionSpec { string absolute_path_uri = 1; bool is_directory = 2; int32 block_reason = 3; }
+message AskQuestionSpec { repeated Question questions = 1; }
+message AskQuestionStep { repeated Question questions = 1; }
+message Question { string question = 1; repeated QuestionOption options = 2; bool is_multi_select = 3; repeated string selected_option_ids = 4; string write_in_response = 5; bool skipped = 6; }
+message QuestionOption { string id = 1; string text = 2; }
+message RunCommandAnswer { bool confirm = 1; string proposed_command_line = 2; string submitted_command_line = 3; bool sandbox_override = 4; }
+message PermissionAnswer { bool allow = 1; int32 scope = 2; bool sandbox_override = 3; }
+message FilePermissionAnswer { bool allow = 1; int32 scope = 2; string absolute_path_uri = 3; }
+message QuestionAnswer { repeated Question responses = 1; bool cancelled = 2; }
+message ApprovalAnswer { bool confirm = 1; }
+message Interaction {
+  string trajectory_id = 1; uint32 step_index = 2; RemoteDetails remote_control_details = 25;
+  oneof answer {
+    RunCommandAnswer run_command = 5;
+    FilePermissionAnswer file_permission = 19;
+    PermissionAnswer permission = 21;
+    QuestionAnswer ask_question = 22;
+    ApprovalAnswer approval_interaction = 23;
+  }
+}
+message InteractionRequest { string cascade_id = 1; Interaction interaction = 2; }
+message Artifact { string artifact_name = 1; string content = 2; string artifact_absolute_uri = 3; }
+message ArtifactUpdate { repeated uint32 indices = 1; repeated Artifact artifact_snapshots = 2; uint32 total_length = 3; }
+message FileDiff { string uri = 1; string original_content = 2; string modified_content = 3; bool is_artifact_file = 4; }
+message DiffsUpdate { repeated uint32 indices = 1; repeated FileDiff trajectory_file_diffs = 2; uint32 total_length = 3; }
+message ReadFileRequest { string uri = 1; string conversation_id = 2; bool user_initiated = 3; int64 offset = 4; }
+message ReadFileResponse { bytes content = 1; int32 language = 2; bool truncated = 3; }
+
+// Official RetrieveUserQuotaSummary through the existing language-server proxy.
+// Fraction/amount are a oneof: an absent value must not become a misleading zero.
+message QuotaRequest { bool force_refresh = 2; }
+message QuotaResponse { QuotaSummary response = 1; }
+message QuotaSummary { repeated QuotaBucket buckets = 1; repeated QuotaGroup groups = 2; string description = 3; }
+message QuotaGroup { repeated QuotaBucket buckets = 1; string display_name = 2; string description = 3; }
+message QuotaBucket {
+  string bucket_id = 1; string display_name = 2; string window = 3;
+  oneof remaining { float remaining_fraction = 4; int64 remaining_amount = 5; }
+  WireTime reset_time = 6; string description = 7; bool disabled = 8;
+}

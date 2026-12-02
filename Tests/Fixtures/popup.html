@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark"><title>Popup smoke test</title>
+<style>body { padding: 24px; font: 17px -apple-system, sans-serif; } button { font: inherit; padding: 16px; }</style>
+<h1>共享窗口</h1>
+<p>向 opener 发送完成事件，然后自动关闭。</p>
+<button onclick="if (window.opener) window.opener.postMessage('弹窗已返回，主页面未刷新', location.origin); window.close()">完成并返回</button>
+</html>

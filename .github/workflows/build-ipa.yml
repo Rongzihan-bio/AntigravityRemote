@@ -1,0 +1,83 @@
+name: Build unsigned IPA
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: macos-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - name: Check Xcode, Swift and iOS Simulator
+        # SwiftProtobuf 1.41.0 requires Swift 6.2, even in Swift 5 language mode.
+        # Keep macos-latest, but fail clearly if its selected toolchain changes.
+        run: |
+          python3 - <<'PY'
+          import json, re, subprocess
+
+          def output(*args):
+              return subprocess.check_output(args, text=True).strip()
+
+          xcode = output("xcodebuild", "-version")
+          swift = output("xcrun", "swift", "--version")
+          print(xcode)
+          print(swift)
+          xcode_version = re.search(r"Xcode (\d+)(?:\.(\d+))?", xcode)
+          swift_version = re.search(r"Swift version (\d+)\.(\d+)", swift)
+          if not xcode_version or int(xcode_version[1]) < 26:
+              raise SystemExit("Xcode 26 or newer is required; select a compatible runner image/toolchain.")
+          if not swift_version or tuple(map(int, swift_version.groups())) < (6, 2):
+              raise SystemExit("Swift 6.2 or newer is required by SwiftProtobuf 1.41.0.")
+          output("xcrun", "--sdk", "iphoneos", "--show-sdk-path")
+          devices = json.loads(output("xcrun", "simctl", "list", "devices", "available", "-j"))["devices"]
+          if not any("iOS" in runtime and device.get("isAvailable") and "iPhone" in device["name"]
+                     for runtime, group in devices.items() for device in group):
+              raise SystemExit("An available iPhone Simulator is required for scripts/test_native.sh.")
+          print("Verified Xcode >= 26, Swift >= 6.2, iPhoneOS SDK and an available iPhone Simulator.")
+          PY
+      - name: Install XcodeGen
+        env:
+          HOMEBREW_NO_AUTO_UPDATE: "1"
+          HOMEBREW_NO_INSTALL_CLEANUP: "1"
+        run: |
+          if ! command -v xcodegen >/dev/null; then
+            brew install xcodegen
+          fi
+          xcodegen --version
+      - name: Test deep links
+        run: ./scripts/test_routes.sh
+      - name: Audit protocol projection
+        run: python3 scripts/audit_protocol.py
+      - name: Native protocol and state tests
+        run: ./scripts/test_native.sh
+      - name: Build IPA
+        run: ./build_ipa.sh
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: AntigravityRemote-unsigned
+          path: dist/AntigravityRemote-unsigned.ipa
+          if-no-files-found: error
+          retention-days: 14
+          compression-level: 0
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: ${{ !cancelled() }}
+        with:
+          name: validation-logs
+          path: |
+            build/native-tests.log
+            build/build.log
+            build/Logs/Test/*.xcresult
+          if-no-files-found: ignore
+          retention-days: 7
