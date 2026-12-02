@@ -2,12 +2,14 @@
 """Resolve build-only service configuration; never print its value or download JS to disk."""
 import argparse
 import hashlib
+import http.client
 import json
 import os
 from pathlib import Path
 import plistlib
 import re
 import tempfile
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -54,13 +56,18 @@ def official_configuration(manifest, opener=None):
     # Explicitly avoid ambient proxy credentials, browser cookies, auth handlers and redirects.
     opener = opener or urllib.request.build_opener(urllib.request.ProxyHandler({}), NoRedirects())
     request = urllib.request.Request(entry["url"], headers={"User-Agent": "AntigravityRemote-build", "Accept-Encoding": "identity"})
-    try:
-        with opener.open(request, timeout=30) as response:
-            if response.status != 200:
-                raise ConfigurationError("Official resource returned a non-success status.")
-            payload = response.read(entry["bytes"] + 1)
-    except (OSError, urllib.error.URLError) as error:
-        raise ConfigurationError("Cannot fetch the pinned official resource. Check connectivity or use explicit local/none mode.") from error
+    for attempt in range(3):
+        try:
+            with opener.open(request, timeout=30) as response:
+                if response.status != 200:
+                    raise ConfigurationError("Official resource returned a non-success status.")
+                payload = response.read(entry["bytes"] + 1)
+            break
+        except (OSError, urllib.error.URLError, http.client.HTTPException) as error:
+            retryable = not isinstance(error, urllib.error.HTTPError) or error.code in (408, 429, 500, 502, 503, 504)
+            if attempt == 2 or not retryable:
+                raise ConfigurationError("Cannot fetch the pinned official resource. Check connectivity or use explicit local/none mode.") from error
+            time.sleep(2 ** attempt)
     return {"api_key": extract_key(payload, entry), "source": {
         "kind": "official-public-web", "host": "www.gstatic.com",
         "artifact": "hub.js", "sha256": entry["sha256"], "bytes": entry["bytes"]}}

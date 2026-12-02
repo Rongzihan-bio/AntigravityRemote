@@ -80,9 +80,30 @@ class ServiceConfigurationTests(unittest.TestCase):
         class Opener:
             def open(inner, *args, **kwargs):
                 raise OSError(self.key)
-        with self.assertRaises(service.ConfigurationError) as result:
+        with patch.object(service.time, "sleep"), self.assertRaises(service.ConfigurationError) as result:
             service.official_configuration(self.manifest, Opener())
         self.assertNotIn(self.key, str(result.exception))
+
+    def test_transient_network_failure_retries_same_public_resource(self):
+        response = io.BytesIO(self.payload)
+        response.status = 200
+        from unittest.mock import Mock
+        opener = Mock()
+        opener.open.side_effect = [OSError("transient"), response]
+        with patch.object(service.time, "sleep") as sleep:
+            config = service.official_configuration(self.manifest, opener)
+        self.assertEqual(config["api_key"], self.key)
+        self.assertEqual(opener.open.call_count, 2)
+        sleep.assert_called_once_with(1)
+
+    def test_http_permission_failure_is_not_retried(self):
+        from unittest.mock import Mock
+        opener = Mock()
+        opener.open.side_effect = service.urllib.error.HTTPError(self.entry["url"], 403, "denied", {}, None)
+        with patch.object(service.time, "sleep") as sleep, self.assertRaises(service.ConfigurationError):
+            service.official_configuration(self.manifest, opener)
+        self.assertEqual(opener.open.call_count, 1)
+        sleep.assert_not_called()
 
     def test_private_file_permissions_and_local_override(self):
         local = self.root / "Secrets.xcconfig"
