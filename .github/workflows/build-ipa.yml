@@ -66,13 +66,16 @@ jobs:
               raise SystemExit("An available iPhone Simulator is required for scripts/test_native.sh.")
           print("Verified Xcode >= 26, Swift >= 6.2, iPhoneOS SDK and an available iPhone Simulator.")
           PY
-      - name: Install XcodeGen
+      - name: Install XcodeGen and ad-hoc signing tool
         env:
           HOMEBREW_NO_AUTO_UPDATE: "1"
           HOMEBREW_NO_INSTALL_CLEANUP: "1"
         run: |
           if ! command -v xcodegen >/dev/null; then
             brew install xcodegen
+          fi
+          if ! command -v ldid >/dev/null; then
+            brew install ldid
           fi
           xcodegen --version
       - name: Test deep links
