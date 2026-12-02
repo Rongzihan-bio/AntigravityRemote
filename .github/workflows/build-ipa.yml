@@ -20,6 +20,25 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           persist-credentials: false
+          fetch-depth: 0
+      - name: Scan source history for credentials
+        env:
+          HOMEBREW_NO_AUTO_UPDATE: "1"
+          HOMEBREW_NO_INSTALL_CLEANUP: "1"
+        run: |
+          if git ls-files --error-unmatch Config/Secrets.xcconfig >/dev/null 2>&1; then
+            echo "Private service configuration must not be tracked." >&2
+            exit 1
+          fi
+          if ! command -v gitleaks >/dev/null; then
+            brew install gitleaks
+          fi
+          printf '[extend]\nuseDefault = true\n' > "$RUNNER_TEMP/agremote-gitleaks.toml"
+          : > "$RUNNER_TEMP/agremote-gitleaks-ignore"
+          gitleaks git --redact --no-banner --log-opts=--all \
+            --config "$RUNNER_TEMP/agremote-gitleaks.toml" \
+            --gitleaks-ignore-path "$RUNNER_TEMP/agremote-gitleaks-ignore" \
+            --ignore-gitleaks-allow
       - name: Check Xcode, Swift and iOS Simulator
         # SwiftProtobuf 1.41.0 requires Swift 6.2, even in Swift 5 language mode.
         # Keep macos-latest, but fail clearly if its selected toolchain changes.
@@ -64,6 +83,16 @@ jobs:
         run: ./scripts/test_native.sh
       - name: Build IPA
         run: ./build_ipa.sh
+      - name: Verify public IPA contains no service key
+        run: |
+          python3 - <<'PY'
+          import plistlib, zipfile
+          with zipfile.ZipFile("dist/AntigravityRemote-unsigned.ipa") as package:
+              info = plistlib.loads(package.read("Payload/AntigravityRemote.app/Info.plist"))
+          if info.get("AGRemoteAPIKey") not in (None, ""):
+              raise SystemExit("Refusing to upload an IPA containing service configuration.")
+          print("Verified the public IPA contains no service key.")
+          PY
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: AntigravityRemote-unsigned

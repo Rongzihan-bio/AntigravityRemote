@@ -1,5 +1,10 @@
 # Security and privacy
 
+Public CI scans the full checked-out Git history using default Gitleaks rules,
+without repository allowlists or inline suppressions. It rejects a tracked private
+configuration file and checks that the packaged app contains no service key before
+uploading an IPA artifact. These checks do not replace reviewing contributions.
+
 AntigravityRemote is an unofficial client. Only connect computers and Google
 sessions you are authorized to use. Authentication remains in Google's login
 page; native requests use the session for the fixed Remote service origin.
