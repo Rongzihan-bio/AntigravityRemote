@@ -7,7 +7,7 @@
 
 - 用 `project.yml` 修改工程配置，再运行 `xcodegen generate`；提交共享工程与
   `Package.resolved`，不要提交 Xcode 的个人状态或构建目录。
-- 保持最低 iOS 16.0 和 SwiftProtobuf 1.41.0，普通构建无需下载官方网页脚本。
+- 保持最低 iOS 16.0 和 SwiftProtobuf 1.41.0，协议不在普通构建中重新生成。默认打包只下载已固定并校验哈希的官方资源来读取服务配置，禁止打印或提交配置值。
 - 协议改动需要可核对的来源与测试。不要猜测接口或分页字段，也不要把合成响应
   描述为真实后端验收。更新生成代码时遵循 [协议说明](Protocol/SOURCES.md)。
 - 保留发送 / 停止结果待确认的核对流程，以及审批的来源、历史新鲜度和 SHA-256
@@ -18,6 +18,7 @@
 
 ```bash
 python3 scripts/audit_protocol.py
+python3 -m unittest discover -s Tests/Build -v
 ./scripts/test_routes.sh
 ./scripts/test_native.sh
 ./build_ipa.sh

@@ -2,8 +2,9 @@
 
 Public CI scans the full checked-out Git history using default Gitleaks rules,
 without repository allowlists or inline suppressions. It rejects a tracked private
-configuration file and checks that the packaged app contains no service key before
-uploading an IPA artifact. These checks do not replace reviewing contributions.
+configuration file. Public package upload requires configuration from the verified
+official public resource, not a private local configuration. These checks do not
+replace reviewing contributions.
 
 AntigravityRemote is an unofficial client. Only connect computers and Google
 sessions you are authorized to use. Authentication remains in Google's login
@@ -34,26 +35,35 @@ content when producing examples or screenshots.
 
 ## Local configuration and build artifacts
 
-The repository does not bundle a Google Remote service API key. The checked-in
+The source repository does not bundle a fixed Google Remote service API key. The checked-in
 `Config/App.xcconfig` optionally includes the ignored `Config/Secrets.xcconfig`;
 `Config/Secrets.example.xcconfig` is an empty template for the `AGREMOTE_API_KEY`
 build setting, injected as `AGRemoteAPIKey` in the app's Info.plist.
-Without that configuration the app can build and run offline tests, but native
-connection attempts fail with an explicit missing-configuration error. There is
-no built-in fallback key.
+Direct Xcode builds without that configuration can run offline tests, but native
+connection attempts fail with an explicit missing-configuration error.
+
+`build_ipa.sh` defaults to `AGREMOTE_SERVICE_CONFIG=official`: anonymously fetch
+the pinned `hub.js` from `www.gstatic.com`, validate its size and SHA-256 from the
+source manifest, and extract the unique `ConfigService.API_KEY` assignment. No
+browser credentials, auth headers, redirects or execution of downloaded JS are
+involved. A changed/unavailable source fails closed. The value is saved only in
+ignored `build/service-config.json` with mode 0600 and installed into Info.plist
+after compilation, before ad-hoc signing. No key is passed on the xcodebuild command
+line or printed to build logs. Public packages contain this public website
+configuration; it is extractable and is not a secret store.
 
 Only supply configuration you are authorized to use with the intended service.
-The project does not provide a service key or assert that an arbitrary Google
-Cloud API key can access Antigravity Remote. Configuration does not replace login,
+The project does not assert that an arbitrary Google Cloud API key can access
+Antigravity Remote. Configuration does not replace login,
 account permissions or service authorization, and is not evidence of a supported
 third-party API or SDK.
 
 Never commit service keys or add scanner exceptions to permit them. Do not upload
-`Secrets.xcconfig`, credentials, populated build settings, or app packages built
-with real service configuration. Values injected into an app can be extracted
-from its package: an ignored local file does not make the resulting binary a
-secure secret store. Default CI builds omit the key and cannot establish a native
-Remote connection without a separately configured build.
+`Secrets.xcconfig`, personal credentials, populated private build settings or
+packages made with private configuration. `AGREMOTE_SERVICE_CONFIG=local` is an
+explicit private-build override; public CI rejects such packages. Use
+`AGREMOTE_SERVICE_CONFIG=none` for a keyless offline package. Simulator tests
+always override the key to empty and use synthetic authentication fixtures.
 
 ## Test data
 

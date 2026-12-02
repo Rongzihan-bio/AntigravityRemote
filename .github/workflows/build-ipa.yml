@@ -12,7 +12,7 @@ concurrency:
 jobs:
   build:
     runs-on: macos-latest
-    timeout-minutes: 60
+    timeout-minutes: 35
     defaults:
       run:
         shell: bash
@@ -79,34 +79,70 @@ jobs:
         run: ./scripts/test_routes.sh
       - name: Audit protocol projection
         run: python3 scripts/audit_protocol.py
-      - name: Native protocol and state tests
-        run: ./scripts/test_native.sh
+      - name: Test build configuration handling
+        run: python3 -m unittest discover -s Tests/Build -v
       - name: Build IPA
+        env:
+          AGREMOTE_SERVICE_CONFIG: official
         run: ./build_ipa.sh
-      - name: Verify public IPA contains no service key
+      - name: Verify public configuration provenance and package checksums
         run: |
-          python3 - <<'PY'
-          import plistlib, zipfile
-          with zipfile.ZipFile("dist/AntigravityRemote-unsigned.ipa") as package:
-              info = plistlib.loads(package.read("Payload/AntigravityRemote.app/Info.plist"))
-          if info.get("AGRemoteAPIKey") not in (None, ""):
-              raise SystemExit("Refusing to upload an IPA containing service configuration.")
-          print("Verified the public IPA contains no service key.")
-          PY
+          python3 scripts/prepare_service_config.py verify --require-official \
+            --config build/service-config.json --ipa dist/AntigravityRemote-unsigned.ipa
+          cmp dist/AntigravityRemote-unsigned.ipa dist/AntigravityRemote-unsigned.tipa
+          cd dist
+          shasum -a 256 -c SHA256SUMS
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: AntigravityRemote-unsigned
-          path: dist/AntigravityRemote-unsigned.ipa
+          path: |
+            dist/AntigravityRemote-unsigned.ipa
+            dist/AntigravityRemote-unsigned.tipa
+            dist/SHA256SUMS
+            dist/build-info.json
           if-no-files-found: error
           retention-days: 14
           compression-level: 0
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
-        if: ${{ !cancelled() }}
+        if: ${{ always() }}
+        timeout-minutes: 3
         with:
-          name: validation-logs
+          name: build-log
+          path: build/build.log
+          if-no-files-found: ignore
+          retention-days: 7
+  native-tests:
+    # Simulator failures/timeouts are reported independently; they must not
+    # prevent producing a device package or be disguised as a build failure.
+    runs-on: macos-latest
+    timeout-minutes: 35
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - name: Install XcodeGen and inspect toolchain
+        env:
+          HOMEBREW_NO_AUTO_UPDATE: "1"
+          HOMEBREW_NO_INSTALL_CLEANUP: "1"
+        run: |
+          if ! command -v xcodegen >/dev/null; then
+            brew install xcodegen
+          fi
+          xcodebuild -version
+          xcrun swift --version
+      - name: Native protocol, browser and UI tests
+        timeout-minutes: 28
+        run: ./scripts/test_native.sh
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: ${{ always() }}
+        timeout-minutes: 3
+        with:
+          name: native-test-results
           path: |
             build/native-tests.log
-            build/build.log
             build/Logs/Test/*.xcresult
           if-no-files-found: ignore
           retention-days: 7

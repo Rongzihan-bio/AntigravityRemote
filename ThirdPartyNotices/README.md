@@ -11,7 +11,8 @@ Original application code, tests and project documentation are available under t
   [SwiftProtobuf-LICENSE.txt](SwiftProtobuf-LICENSE.txt).
 - Swift Package Manager resolves this dependency. Its source is not vendored into
   this repository. The generated protocol file is checked in so ordinary builds
-  do not need a generator or a frontend download.
+  do not need a protocol generator. Package builds separately fetch the pinned
+  public frontend resource for service configuration.
 
 ## Protocol references
 
@@ -22,12 +23,15 @@ JavaScript bundles are not included. This project's MIT license does not relicen
 upstream implementations, grant a Google service entitlement, or imply an official
 third-party SDK.
 
-No Google Remote service API key is bundled in this repository. Local service
-configuration is supplied through the ignored `Config/Secrets.xcconfig`, using
-the empty `Config/Secrets.example.xcconfig` template. A configured build still
+No fixed Google Remote service API key is bundled in source. Default package builds
+extract public website configuration from the hash-verified official resource;
+the upstream JavaScript is neither executed nor saved in the repository. Private
+builds may explicitly use ignored local configuration instead. A configured build still
 requires valid login and service access; configuration does not grant permission
 to use an internal endpoint or make an arbitrary Google Cloud key compatible.
-Do not redistribute keys or binaries containing real service configuration.
+Released packages contain extractable public website configuration, not a personal
+account session. This project's MIT license does not relicense Google's configuration.
+Do not publish private configuration or personal credentials.
 
 ## Artwork and names
 

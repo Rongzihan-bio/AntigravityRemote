@@ -19,9 +19,9 @@
 
 核对的公开实现包括 OZa、PZa、GrpcClientService、RemoteControlComponent.authMetadata、OPClientBase、StreamBodyClientReadableStream、xqa。认证使用 SAPISID/1P/3P 的时间戳、Cookie 值、固定 Origin 的 SHA-1 格式。
 
-仓库不收录 Google Remote 服务 API key，也不设置允许提交该值的扫描例外。`Config/App.xcconfig` 可选加载本地且不受版本控制的 `Config/Secrets.xcconfig`，空值模板为 `Config/Secrets.example.xcconfig`。缺少配置时可编译，但原生连接明确报错，不使用内置后备密钥。实际连通性仍取决于配置适用范围、有效登录与服务权限；不能据此认为任意 Google Cloud API key 可用，或这些内部接口已获第三方 SDK 授权。
+源码不收录固定的 Google Remote 服务 API key，也不设置允许提交该值的扫描例外。默认 `build_ipa.sh` 匿名获取 manifest 中固定的 `hub.js`，核对字节数与 SHA-256 后提取唯一的 `ConfigService.API_KEY` 并在打包时注入，不执行脚本、不生成协议、不写入源码或日志。`AGREMOTE_SERVICE_CONFIG=none` 允许无配置离线打包；`local` 明确使用本地 `Config/Secrets.xcconfig`。直接 Xcode 构建仍可选加载此本机文件。实际连通性仍取决于配置适用范围、有效登录与服务权限；不能据此认为任意 Google Cloud API key 可用，或这些内部接口已获第三方 SDK 授权。
 
-配置值注入 App 后可从安装包提取，不能将其作为秘密公开嵌入代码或发布产物。不得提交真实密钥、本地配置文件或包含真实配置的安装包；协议来源记录仅用于说明字段与线格式，不承担密钥分发功能。
+公开发布包包含来自该已校验官方资源的网页配置，可被提取，不应视为秘密。不得提交配置值、本地私有配置或个人凭据；CI 发布检查拒绝本机私有配置来源。协议来源与配置来源均保留固定版本及哈希，来源不可用或内容变化时须人工重新核对。
 
 ## 内层投影
 

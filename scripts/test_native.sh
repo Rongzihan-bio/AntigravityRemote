@@ -17,4 +17,6 @@ xcodebuild -project AntigravityRemote.xcodeproj -scheme AntigravityRemote \
     -configuration Debug -destination "platform=iOS Simulator,id=$SIMULATOR_ID" \
     -derivedDataPath build -clonedSourcePackagesDirPath build/SourcePackages \
     -parallel-testing-enabled NO CODE_SIGNING_ALLOWED=YES CODE_SIGNING_REQUIRED=NO \
-    CODE_SIGN_IDENTITY=- test 2>&1 | tee build/native-tests.log
+    -test-timeouts-enabled YES -default-test-execution-time-allowance 90 \
+    -maximum-test-execution-time-allowance 180 \
+    CODE_SIGN_IDENTITY=- AGREMOTE_API_KEY="" test 2>&1 | tee build/native-tests.log
